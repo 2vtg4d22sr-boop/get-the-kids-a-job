@@ -49,30 +49,30 @@ const packetUrls=new Set();
 function clearPacketUrls(){for(const u of packetUrls) URL.revokeObjectURL(u);packetUrls.clear()}
 function packetButton(j){
  const id=Number(j.id);
- if(!Number.isSafeInteger(id)||id<=0||String(j.candidate).toLowerCase()!=="bailey"||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
+ if(!Number.isSafeInteger(id)||id<=0||!["bailey","morgan"].includes(String(j.candidate).toLowerCase())||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
  return '<span class="packet-tools"><button type="button" class="btn packet-btn" onclick="event.stopPropagation();applicationPacket('+id+',this)">Get Application PDF</button><span class="packet-state" role="status"></span></span>';
 }
 async function applicationPacket(id,button){
- if(!session){closeQuick();signin.classList.remove("hidden");authMsg.textContent="Sign in to request or download an application PDF.";signin.scrollIntoView({behavior:"smooth",block:"center"});document.getElementById("email").focus({preventScroll:true});return}
+ if(!session){closeQuick();signin.classList.remove("hidden");authMsg.textContent="Sign in with your family Hub account to request or download a PDF.";signin.scrollIntoView({behavior:"smooth",block:"center"});document.getElementById("email").focus({preventScroll:true});return}
  const who=session.user.id, status=button.parentElement.querySelector(".packet-state");
  const same=()=>session?.user.id===who&&button.isConnected;
  const say=(s)=>{if(same()) status.textContent=s};
  button.disabled=true;say("Checking…");
  try {
-  const {data:access,error:accessError}=await db.from("job_hub_packet_access").select("pilot_job_id").eq("user_id",who).maybeSingle();
+  const {data:access,error:accessError}=await db.from("job_hub_family_members").select("user_id").eq("user_id",who).maybeSingle();
   if(accessError) throw accessError;
   if(!same()) return;
-  if(!access||(access.pilot_job_id!==null&&Number(access.pilot_job_id)!==id)){say("This account doesn’t have private PDF access for this job yet.");return}
-  const {data:row,error:rowError}=await db.from("job_hub_packets").select("ready,pdf_name").eq("user_id",who).eq("job_id",id).maybeSingle();
+  if(!access){say("Private PDFs are available to approved family accounts only.");return}
+  const {data:row,error:rowError}=await db.from("job_hub_family_packets").select("ready,is_sample").eq("job_id",id).maybeSingle();
   if(rowError) throw rowError;
   if(!same()) return;
   if(!row){
-   const {error}=await db.from("job_hub_packets").insert({job_id:id});
+   const {error}=await db.from("job_hub_family_packets").insert({job_id:id});
    if(error&&error.code!=="23505") throw error;
    say("Requested. Check back here for the PDF.");button.textContent="Check PDF";return;
   }
   if(!row.ready){say("Requested. Check back here for the PDF.");button.textContent="Check PDF";return}
-  const {data:file,error:fileError}=await db.from("job_hub_packets").select("pdf_bytes,pdf_name").eq("user_id",who).eq("job_id",id).single();
+  const {data:file,error:fileError}=await db.from("job_hub_family_packets").select("pdf_bytes,pdf_name,is_sample").eq("job_id",id).single();
   if(fileError) throw fileError;
   if(!same()) return;
   const hex=String(file.pdf_bytes||"").slice(2);
@@ -84,8 +84,8 @@ async function applicationPacket(id,button){
   setTimeout(()=>{URL.revokeObjectURL(u);packetUrls.delete(u);if(save.href===u&&save.isConnected) save.remove()},120000);
   const save=document.createElement("a");
   save.href=u;save.download=file.pdf_name;save.className="packet-save";save.textContent="Download again";
-  status.replaceChildren(document.createTextNode("Ready. "),save);
-  button.textContent="Download PDF";save.click();
+  status.replaceChildren(document.createTextNode(file.is_sample?"Sample only. Do not submit. ":"Ready. "),save);
+  button.textContent=file.is_sample?"Download Sample PDF":"Download PDF";save.click();
  } catch (_) {say("Couldn’t open the private PDF. Please try again.");}
  finally {if(same()) button.disabled=false}
 }
