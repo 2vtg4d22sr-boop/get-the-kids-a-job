@@ -49,7 +49,7 @@ const packetUrls=new Set();
 function clearPacketUrls(){for(const u of packetUrls) URL.revokeObjectURL(u);packetUrls.clear()}
 function packetButton(j){
  const id=Number(j.id);
- if(!Number.isSafeInteger(id)||id<=0||!["bailey","morgan"].includes(String(j.candidate).toLowerCase())||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
+ if(!Number.isSafeInteger(id)||id<=0||String(j.candidate).toLowerCase()!=="bailey"||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
  return '<span class="packet-tools"><button type="button" class="btn packet-btn" onclick="event.stopPropagation();applicationPacket('+id+',this)">Get Application PDF</button><span class="packet-state" role="status"></span></span>';
 }
 async function applicationPacket(id,button){
@@ -63,15 +63,15 @@ async function applicationPacket(id,button){
   if(accessError) throw accessError;
   if(!same()) return;
   if(!access){say("Private PDFs are available to approved family accounts only.");return}
-  const {data:row,error:rowError}=await db.from("job_hub_family_packets").select("ready,is_sample").eq("job_id",id).maybeSingle();
+  const {data:row,error:rowError}=await db.from("job_hub_family_packets").select("ready,is_sample,fulfillment_state").eq("job_id",id).maybeSingle();
   if(rowError) throw rowError;
   if(!same()) return;
   if(!row){
    const {error}=await db.from("job_hub_family_packets").insert({job_id:id});
    if(error&&error.code!=="23505") throw error;
-   say("Requested. Check back here for the PDF.");button.textContent="Check PDF";return;
+   say("Requested. New requests are checked about every 30 minutes.");button.textContent="Check PDF";return;
   }
-  if(!row.ready){say("Requested. Check back here for the PDF.");button.textContent="Check PDF";return}
+  if(!row.ready){say(row.fulfillment_state==="needs_review"?"This posting needs a manual check before a PDF can be prepared.":row.fulfillment_state==="working"?"Preparing the résumé and cover letter. Check back here for the PDF.":"Requested. New requests are checked about every 30 minutes.");button.textContent="Check PDF";return}
   const {data:file,error:fileError}=await db.from("job_hub_family_packets").select("pdf_bytes,pdf_name,is_sample").eq("job_id",id).single();
   if(fileError) throw fileError;
   if(!same()) return;
