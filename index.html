@@ -49,7 +49,7 @@ const packetUrls=new Set();
 function clearPacketUrls(){for(const u of packetUrls) URL.revokeObjectURL(u);packetUrls.clear()}
 function packetButton(j){
  const id=Number(j.id);
- if(!Number.isSafeInteger(id)||id<=0||String(j.candidate).toLowerCase()!=="bailey"||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
+ if(!Number.isSafeInteger(id)||id<=0||!["bailey","morgan"].includes(String(j.candidate).toLowerCase())||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
  return '<span class="packet-tools"><button type="button" class="btn packet-btn" onclick="event.stopPropagation();applicationPacket('+id+',this)">Get Application PDF</button><span class="packet-state" role="status"></span></span>';
 }
 async function applicationPacket(id,button){
