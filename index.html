@@ -83,7 +83,7 @@ async function loadPdfQueue(){
   const jobMap=new Map(jobs.filter(j=>j.candidate===view&&Number.isSafeInteger(Number(j.id))&&Number(j.id)>0).map(j=>[Number(j.id),j]));
   const ids=[...jobMap.keys()],rows=[];
   for(let i=0;i<ids.length;i+=100){
-   const q=await db.from("job_hub_family_packets").select("job_id,ready,is_sample,fulfillment_state").in("job_id",ids.slice(i,i+100)).eq("is_sample",false).order("requested_at",{ascending:false});
+   const q=await db.from("job_hub_family_packets").select("job_id,ready,is_sample,fulfillment_state").in("job_id",ids.slice(i,i+100)).eq("is_sample",false).order("job_id",{ascending:false});
    if(!current())return;
    if(q.error)throw q.error;
    rows.push(...(q.data||[]));
