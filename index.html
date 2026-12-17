@@ -19,7 +19,7 @@
 .pdf-queue .pdf-status-review{background:#fff0ca;color:var(--blue)}
 .pdf-queue .pdf-status-ready{background:var(--green);color:var(--blue)}
 .pdf-queue-row{padding:10px 12px;margin:0 0 6px;border-radius:16px;background:#f6faf9}
-.pdf-queue-row>div:first-child{min-width:0;overflow-wrap:anywhere}
+.pdf-queue-row>div:first-child{min-width:0;overflow-wrap:anywhere}.pdf-queue p.pdf-queue-note{color:#39475b;max-width:65ch}
 .pdf-queue-actions .btn,.pdf-queue-head .btn,.pdf-queue-refresh .btn{min-height:44px;cursor:pointer}
 .pdf-queue .pdf-download{border:0;background:var(--blue);color:var(--white)}
 .pdf-queue-refresh{display:flex;justify-content:flex-end;margin:10px 0 4px}
@@ -98,7 +98,7 @@ function pdfQueueList(rows,jobMap){
   const style={Queued:'queued',Preparing:'preparing','Needs review':'review',Ready:'ready'}[state];
   return '<h3><span class="pill pdf-status-'+style+'">'+state+' ('+matches.length+')</span></h3>'+matches.map(p=>{
    const id=Number(p.job_id),j=jobMap.get(id);
-   return '<div class="pdf-queue-row"><div><strong>'+e(j.job_title||"Job")+'</strong><p>'+e(j.company||"")+'</p></div><div class="pdf-queue-actions"><button class="btn packet-btn" type="button" onclick="openQuick('+id+')">View job</button>'+(p.ready?'<span class="packet-tools"><button class="btn packet-btn pdf-download" type="button" onclick="applicationPacket('+id+',this)">Download PDF</button><span class="packet-state" role="status"></span></span>':'')+'</div></div>';
+   return '<div class="pdf-queue-row"><div><strong>'+e(j.job_title||"Job")+'</strong><p>'+e(j.company||"")+'</p>'+(p.review_note?'<p class="pdf-queue-note">'+e(p.review_note)+'</p>':'')+'</div><div class="pdf-queue-actions"><button class="btn packet-btn" type="button" onclick="openQuick('+id+')">View job</button>'+(p.ready?'<span class="packet-tools"><button class="btn packet-btn pdf-download" type="button" onclick="applicationPacket('+id+',this)">Download PDF</button><span class="packet-state" role="status"></span></span>':'')+'</div></div>';
   }).join("");
  }).join("")||'<p>No PDF requests yet. Use <strong>Get Application PDF</strong> on a job to add one.</p>';
 }
@@ -125,7 +125,7 @@ async function loadPdfQueue(){
   const jobMap=new Map(jobs.filter(j=>j.candidate===view&&Number.isSafeInteger(Number(j.id))&&Number(j.id)>0).map(j=>[Number(j.id),j]));
   const ids=[...jobMap.keys()],rows=[];
   for(let i=0;i<ids.length;i+=100){
-   const q=await db.from("job_hub_family_packets").select("job_id,ready,is_sample,fulfillment_state").in("job_id",ids.slice(i,i+100)).eq("is_sample",false).order("job_id",{ascending:false});
+   const q=await db.from("job_hub_family_packets").select("job_id,ready,is_sample,fulfillment_state,review_note").in("job_id",ids.slice(i,i+100)).eq("is_sample",false).order("job_id",{ascending:false});
    if(!current())return;
    if(q.error)throw q.error;
    rows.push(...(q.data||[]));
