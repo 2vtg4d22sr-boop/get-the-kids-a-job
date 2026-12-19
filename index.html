@@ -27,7 +27,7 @@
 .pdf-queue .packet-state{display:block;color:var(--muted);font-size:.8rem}
 .pdf-queue .packet-state:empty{display:none}
 @media(max-width:540px){.pdf-queue-row{align-items:flex-start;flex-direction:column}.pdf-queue-actions{gap:7px}.pdf-queue-titleline{gap:5px}}
-.job-outreach{margin:12px 0;border:1px solid #dce5ec;border-radius:14px;overflow:hidden;background:#fff}.job-outreach summary{padding:10px 13px;color:var(--blue);font-weight:850;cursor:pointer}.outreach-body{padding:0 13px 12px;font-size:14px;overflow-wrap:anywhere}.outreach-contact{font-weight:850}.outreach-body p{margin:6px 0 9px}.outreach-note{margin-top:12px}.outreach-note label{display:block;font-weight:800;margin-bottom:4px}.outreach-note textarea{width:100%;max-width:100%;resize:vertical;padding:8px;border:1px solid #dce5ec;border-radius:8px;color:#17252e;background:#fff;font:inherit}.outreach-note .btn{border:0;cursor:pointer;margin-top:4px}</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body><header><div class="eyebrow">FAMILY JOB HUB</div><h1>GET THE KIDS A JOB</h1><div class="sub">Bailey + Morgan opportunities from the live daily job-scan database.</div></header><main class="wrap"><div class="toolbar"><button class="tab active" data-c="All">All Jobs</button><button class="tab" data-c="Bailey">Bailey</button><button class="tab" data-c="Morgan">Morgan</button><button class="tab" data-c="Stretch Jobs">Stretch Jobs</button><button class="tab" data-c="Archive">Archive</button><div class="authbar"><span id="who"></span><button id="authBtn" class="authbtn">Editor Sign In</button></div></div><div id="signin" class="signin hidden"><b>Authorized editor sign-in</b><p>Enter one of the approved email addresses. We’ll email you a one-time sign-in link.</p><input id="email" type="email" placeholder="Email address"> <button id="sendCode" class="authbtn">Email Sign-In Link</button><div id="authMsg" class="meta"></div></div><div id="searchSettings" class="searchsettings hidden"></div><section id="pdfQueue" class="pdf-queue hidden" aria-label="Application PDFs"><div class="pdf-queue-head"><div><div class="pdf-queue-titleline"><span class="pill" id="pdfQueueCandidate" aria-hidden="true"></span><h2 id="pdfQueueTitle">Application PDFs</h2></div><p>Private to approved family sign-ins.</p></div><button id="pdfQueueToggle" type="button" class="btn packet-btn" aria-controls="pdfQueueContent" aria-expanded="true" onclick="togglePdfQueue()">Collapse</button></div><div id="pdfQueueContent"><div class="pdf-queue-refresh"><button type="button" class="btn packet-btn" onclick="loadPdfQueue()">Refresh</button></div><div id="pdfQueueBody" aria-live="polite"></div></div></section><section class="summary"><div class="stat"><b id="total">—</b><span>ACTIVE JOBS</span></div><div class="stat"><b id="new">—</b><span>NEW</span></div><div class="stat"><b id="interested">—</b><span>INTERESTED</span></div><div class="stat"><b id="applied">—</b><span>APPLIED</span></div></section><div id="archiveMonths" class="toolbar hidden" aria-label="Archive month"></div><div id="grid" class="grid"><div class="empty">Loading live jobs…</div></div><div class="footer">Live Supabase data · Authorized editors can securely update application tracking.</div></main><div id="toast" class="toast hidden"></div><div id="modalBack" class="modalback hidden" onclick="if(event.target===this)closeQuick()"><div id="quickModal" class="modal"></div></div><script>
+.job-outreach{margin:12px 0;border:1px solid #dce5ec;border-radius:14px;overflow:hidden;background:#fff}.job-outreach summary{padding:10px 13px;color:var(--blue);font-weight:850;cursor:pointer}.outreach-body{padding:0 13px 12px;font-size:14px;overflow-wrap:anywhere}.outreach-contact{font-weight:850}.outreach-body p{margin:6px 0 9px}.outreach-note{margin-top:12px}.outreach-note label{display:block;font-weight:800;margin-bottom:4px}.outreach-note textarea{width:100%;max-width:100%;resize:vertical;padding:8px;border:1px solid #dce5ec;border-radius:8px;color:#17252e;background:#fff;font:inherit}.outreach-note .btn{border:0;cursor:pointer;margin-top:4px}.packet-btn:disabled{cursor:default;opacity:.68}</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body><header><div class="eyebrow">FAMILY JOB HUB</div><h1>GET THE KIDS A JOB</h1><div class="sub">Bailey + Morgan opportunities from the live daily job-scan database.</div></header><main class="wrap"><div class="toolbar"><button class="tab active" data-c="All">All Jobs</button><button class="tab" data-c="Bailey">Bailey</button><button class="tab" data-c="Morgan">Morgan</button><button class="tab" data-c="Stretch Jobs">Stretch Jobs</button><button class="tab" data-c="Archive">Archive</button><div class="authbar"><span id="who"></span><button id="authBtn" class="authbtn">Editor Sign In</button></div></div><div id="signin" class="signin hidden"><b>Authorized editor sign-in</b><p>Enter one of the approved email addresses. We’ll email you a one-time sign-in link.</p><input id="email" type="email" placeholder="Email address"> <button id="sendCode" class="authbtn">Email Sign-In Link</button><div id="authMsg" class="meta"></div></div><div id="searchSettings" class="searchsettings hidden"></div><section id="pdfQueue" class="pdf-queue hidden" aria-label="Application PDFs"><div class="pdf-queue-head"><div><div class="pdf-queue-titleline"><span class="pill" id="pdfQueueCandidate" aria-hidden="true"></span><h2 id="pdfQueueTitle">Application PDFs</h2></div><p>Private to approved family sign-ins.</p></div><button id="pdfQueueToggle" type="button" class="btn packet-btn" aria-controls="pdfQueueContent" aria-expanded="true" onclick="togglePdfQueue()">Collapse</button></div><div id="pdfQueueContent"><div class="pdf-queue-refresh"><button type="button" class="btn packet-btn" onclick="loadPdfQueue()">Refresh</button></div><div id="pdfQueueBody" aria-live="polite"></div></div></section><section class="summary"><div class="stat"><b id="total">—</b><span>ACTIVE JOBS</span></div><div class="stat"><b id="new">—</b><span>NEW</span></div><div class="stat"><b id="interested">—</b><span>INTERESTED</span></div><div class="stat"><b id="applied">—</b><span>APPLIED</span></div></section><div id="archiveMonths" class="toolbar hidden" aria-label="Archive month"></div><div id="grid" class="grid"><div class="empty">Loading live jobs…</div></div><div class="footer">Live Supabase data · Authorized editors can securely update application tracking.</div></main><div id="toast" class="toast hidden"></div><div id="modalBack" class="modalback hidden" onclick="if(event.target===this)closeQuick()"><div id="quickModal" class="modal"></div></div><script>
 const SB="https://zhzvibozwiquzuazxktp.supabase.co",KEY="sb_publishable_JvvQzjGpRncE5G3SQU2J-g_jpZHr-RK";const db=supabase.createClient(SB,KEY);let jobs=[],candidate="All",session=null,archiveMonth=null;const e=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]));const l=(u,t,c)=>/^https?:\/\//i.test(String(u||""))?'<a class="btn '+c+'" href="'+e(u)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+t+'</a>':"";
 
 // Fit rubric v1: weighted evidence assessment, never a hiring probability.
@@ -86,16 +86,16 @@ function togglePdfQueue(){
 }
 function pdfQueueState(p){
  if(p.ready)return "Ready";
- if(p.fulfillment_state==="needs_review")return "Needs review";
+ if(p.fulfillment_state==="needs_review")return "Unavailable";
  if(p.fulfillment_state==="working")return "Preparing";
  return "Queued";
 }
 function pdfQueueList(rows,jobMap){
- const states=["Queued","Preparing","Needs review","Ready"];
+ const states=["Queued","Preparing","Unavailable","Ready"];
  return states.map(state=>{
   const matches=rows.filter(p=>p.job_id>0&&!p.is_sample&&jobMap.has(Number(p.job_id))&&pdfQueueState(p)===state);
   if(!matches.length)return "";
-  const style={Queued:'queued',Preparing:'preparing','Needs review':'review',Ready:'ready'}[state];
+  const style={Queued:'queued',Preparing:'preparing',Unavailable:'review',Ready:'ready'}[state];
   return '<h3><span class="pill pdf-status-'+style+'">'+state+' ('+matches.length+')</span></h3>'+matches.map(p=>{
    const id=Number(p.job_id),j=jobMap.get(id);
    return '<div class="pdf-queue-row"><div><strong>'+e(j.job_title||"Job")+'</strong><p>'+e(j.company||"")+'</p>'+(p.review_note?'<p class="pdf-queue-note">'+e(p.review_note)+'</p>':'')+'</div><div class="pdf-queue-actions"><button class="btn packet-btn" type="button" onclick="openQuick('+id+')">View job</button>'+(p.ready?'<span class="packet-tools"><button class="btn packet-btn pdf-download" type="button" onclick="applicationPacket('+id+',this)">Download PDF</button><span class="packet-state" role="status"></span></span>':'')+'</div></div>';
@@ -106,13 +106,14 @@ let tilePdfStates=new Map(), tilePdfUser=null;
 function paintTilePdfButtons(){
  const owned=!!session&&session.user.id===tilePdfUser;
  document.querySelectorAll("button[data-pdf-job]").forEach(b=>{
-  if(b.disabled)return;
+  if(b.dataset.pdfBusy==="1")return;
   const r=owned?tilePdfStates.get(Number(b.dataset.pdfJob)):null;
   const state=r?pdfQueueState(r):"";
-  b.textContent=state==="Needs review"&&jobs.some(j=>Number(j.id)===Number(b.dataset.pdfJob)&&j.candidate==="Bailey")?"Continue anyway":({Ready:"Download PDF",Queued:"Check PDF",Preparing:"Preparing PDF","Needs review":"Needs review"})[state]||"Get Application PDF";
+  b.textContent=({Ready:"Download PDF",Queued:"Check PDF",Preparing:"Preparing PDF",Unavailable:"PDF unavailable"})[state]||"Get Application PDF";
+  b.disabled=state==="Unavailable";
   b.classList.toggle("pdf-download",state==="Ready");
   const status=b.parentElement.querySelector(".packet-state");
-  if(status&&!status.querySelector(".packet-save"))status.textContent=state==="Needs review"?(r.review_note||state):state;
+  if(status&&!status.querySelector(".packet-save"))status.textContent=(r?.review_note&&(state==="Unavailable"||state==="Ready"))?r.review_note:state;
  });
 }
 async function loadPdfQueue(){
@@ -186,7 +187,7 @@ async function loadOutreach(panel){
 
 function packetButton(j){
  const id=Number(j.id);
- if(!Number.isSafeInteger(id)||id<=0||!["bailey","morgan"].includes(String(j.candidate).toLowerCase())||String(j.job_status).toLowerCase()!=="active"||archived(j)||deadlinePassed(j))return "";
+ if(!Number.isSafeInteger(id)||id<=0||!["bailey","morgan"].includes(String(j.candidate).toLowerCase())||String(j.job_status).toLowerCase()!=="active"||archived(j)||j.archived_at||deadlinePassed(j))return "";
  return '<span class="packet-tools"><button type="button" class="btn packet-btn" data-pdf-job="'+id+'" onclick="event.stopPropagation();applicationPacket('+id+',this)">Get Application PDF</button><span class="packet-state" role="status"></span></span>';
 }
 async function applicationPacket(id,button){
@@ -194,8 +195,7 @@ async function applicationPacket(id,button){
  const who=session.user.id, status=button.parentElement.querySelector(".packet-state");
  const same=()=>session?.user.id===who&&button.isConnected;
  const say=(s)=>{if(same()) status.textContent=s};
- const confirmedRetry=button.textContent==="Continue anyway";
- button.disabled=true;say("Checking…");
+ button.dataset.pdfBusy="1";button.disabled=true;say("Checking…");
  try {
   const {data:access,error:accessError}=await db.from("job_hub_family_members").select("user_id").eq("user_id",who).maybeSingle();
   if(accessError) throw accessError;
@@ -209,15 +209,12 @@ async function applicationPacket(id,button){
    if(error&&error.code!=="23505") throw error;
    say("Requested. New requests are checked about every 30 minutes.");button.textContent="Check PDF";schedulePdfQueue();return;
   }
-  if(!row.ready&&row.fulfillment_state==="needs_review"&&jobs.some(j=>Number(j.id)===Number(id)&&j.candidate==="Bailey")){
-   if(!confirmedRetry){say(row.review_note||"You can continue and request the PDF anyway.");button.textContent="Continue anyway";return}
-   const {data:queued,error}=await db.rpc("continue_bailey_pdf",{p_job_id:id});
-   if(error)throw error;
-   if(!same())return;
-   if(!queued){say("This request changed or the job is no longer active. Check its latest status.");button.textContent="Check PDF";schedulePdfQueue();return}
-   say("Queued. Your decision to continue was saved.");button.textContent="Check PDF";schedulePdfQueue();return
+  if(!row.ready){
+   if(row.fulfillment_state==="needs_review"){
+    say(row.review_note||"No PDF was generated for this posting.");button.textContent="PDF unavailable";button.dataset.pdfUnavailable="1";schedulePdfQueue();return;
+   }
+   say(row.fulfillment_state==="working"?"Preparing the résumé and cover letter.":"Requested. New requests are checked about every 30 minutes.");button.textContent=row.fulfillment_state==="working"?"Preparing PDF":"Check PDF";schedulePdfQueue();return
   }
-  if(!row.ready){say(row.fulfillment_state==="needs_review"?(row.review_note||"This posting needs a manual check before a PDF can be prepared."):row.fulfillment_state==="working"?"Preparing the résumé and cover letter. Check back here for the PDF.":"Requested. New requests are checked about every 30 minutes.");button.textContent=row.fulfillment_state==="needs_review"?"Needs review":row.fulfillment_state==="working"?"Preparing PDF":"Check PDF";schedulePdfQueue();return}
   const {data:file,error:fileError}=await db.from("job_hub_family_packets").select("pdf_bytes,pdf_name,is_sample").eq("job_id",id).single();
   if(fileError) throw fileError;
   if(!same()) return;
@@ -233,7 +230,7 @@ async function applicationPacket(id,button){
   status.replaceChildren(document.createTextNode(file.is_sample?"Sample only. Do not submit. ":"Ready. "),save);
   button.textContent=file.is_sample?"Download Sample PDF":"Download PDF";button.classList.add("pdf-download");save.click();schedulePdfQueue();
  } catch (_) {say(confirmedRetry?"Couldn’t put this request back in the PDF queue. Please try again.":"Couldn’t check or download the private PDF. Please try again.");}
- finally {if(same()) button.disabled=false}
+ finally {if(same()){delete button.dataset.pdfBusy;button.disabled=button.dataset.pdfUnavailable==="1";delete button.dataset.pdfUnavailable}}
 }
 
 const signin=document.getElementById("signin"),authBtn=document.getElementById("authBtn"),who=document.getElementById("who"),authMsg=document.getElementById("authMsg");
