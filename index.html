@@ -109,7 +109,7 @@ function paintTilePdfButtons(){
   if(b.disabled)return;
   const r=owned?tilePdfStates.get(Number(b.dataset.pdfJob)):null;
   const state=r?pdfQueueState(r):"";
-  b.textContent=({Ready:"Download PDF",Queued:"Check PDF",Preparing:"Preparing PDF","Needs review":"Needs review"})[state]||"Get Application PDF";
+  b.textContent=state==="Needs review"&&jobs.some(j=>Number(j.id)===Number(b.dataset.pdfJob)&&j.candidate==="Bailey")?"Continue anyway":({Ready:"Download PDF",Queued:"Check PDF",Preparing:"Preparing PDF","Needs review":"Needs review"})[state]||"Get Application PDF";
   b.classList.toggle("pdf-download",state==="Ready");
   const status=b.parentElement.querySelector(".packet-state");
   if(status&&!status.querySelector(".packet-save"))status.textContent=state==="Needs review"?(r.review_note||state):state;
@@ -165,6 +165,7 @@ async function applicationPacket(id,button){
  const who=session.user.id, status=button.parentElement.querySelector(".packet-state");
  const same=()=>session?.user.id===who&&button.isConnected;
  const say=(s)=>{if(same()) status.textContent=s};
+ const confirmedRetry=button.textContent==="Continue anyway";
  button.disabled=true;say("Checking…");
  try {
   const {data:access,error:accessError}=await db.from("job_hub_family_members").select("user_id").eq("user_id",who).maybeSingle();
@@ -178,6 +179,14 @@ async function applicationPacket(id,button){
    const {error}=await db.from("job_hub_family_packets").insert({job_id:id});
    if(error&&error.code!=="23505") throw error;
    say("Requested. New requests are checked about every 30 minutes.");button.textContent="Check PDF";schedulePdfQueue();return;
+  }
+  if(!row.ready&&row.fulfillment_state==="needs_review"&&jobs.some(j=>Number(j.id)===Number(id)&&j.candidate==="Bailey")){
+   if(!confirmedRetry){say(row.review_note||"You can continue and request the PDF anyway.");button.textContent="Continue anyway";return}
+   const {data:queued,error}=await db.rpc("continue_bailey_pdf",{p_job_id:id});
+   if(error)throw error;
+   if(!same())return;
+   if(!queued){say("This request changed or the job is no longer active. Check its latest status.");button.textContent="Check PDF";schedulePdfQueue();return}
+   say("Queued. Your decision to continue was saved.");button.textContent="Check PDF";schedulePdfQueue();return
   }
   if(!row.ready){say(row.fulfillment_state==="needs_review"?(row.review_note||"This posting needs a manual check before a PDF can be prepared."):row.fulfillment_state==="working"?"Preparing the résumé and cover letter. Check back here for the PDF.":"Requested. New requests are checked about every 30 minutes.");button.textContent=row.fulfillment_state==="needs_review"?"Needs review":row.fulfillment_state==="working"?"Preparing PDF":"Check PDF";schedulePdfQueue();return}
   const {data:file,error:fileError}=await db.from("job_hub_family_packets").select("pdf_bytes,pdf_name,is_sample").eq("job_id",id).single();
