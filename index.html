@@ -203,7 +203,7 @@ async function applicationPacket(id,button){
   save.href=u;save.download=file.pdf_name;save.className="packet-save";save.textContent="Download again";
   status.replaceChildren(document.createTextNode(file.is_sample?"Sample only. Do not submit. ":"Ready. "),save);
   button.textContent=file.is_sample?"Download Sample PDF":"Download PDF";button.classList.add("pdf-download");save.click();schedulePdfQueue();
- } catch (_) {say("Couldn’t open the private PDF. Please try again.");}
+ } catch (_) {say(confirmedRetry?"Couldn’t put this request back in the PDF queue. Please try again.":"Couldn’t check or download the private PDF. Please try again.");}
  finally {if(same()) button.disabled=false}
 }
 
