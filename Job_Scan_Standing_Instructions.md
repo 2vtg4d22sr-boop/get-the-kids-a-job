@@ -1,0 +1,97 @@
+# GET THE KIDS A JOB — standing scan requirements
+Updated December 24, 2026. Apply to every requested job scan. These requirements supplement existing candidate profiles and supersede conflicting older scan practices.
+
+## Read before each run
+Read this workflow, the latest candidate resumes and preferences, and the live Hub records. Assess Bailey and Morgan separately against their own documented experience; never substitute Chris's background. A scan includes updating the live Hub and reporting results. Preserve existing application tracking and design.
+
+## 1. Fresh discovery is a separate required pass
+Find new openings independently of rechecking existing tiles. Do not count old tiles as discoveries. Search varied role titles, related functions and transferable skills; rotate queries and employer coverage rather than repeating a small fixed set. Search exact listings on Indeed, Glassdoor and LinkedIn and go directly to employer career pages/ATS. Blocked aggregators require alternative sources, not an early conclusion that there are no jobs.
+
+For Bailey, cover Denver-area operations, business support, project/program coordination, client service without sales quotas, administrative operations, suitable logistics and marketing execution. Include local employers, universities, public employers and relevant local boards.
+
+For Morgan, cover communications, social media, content, editorial, publishing, creative/video production and project/production coordination. Directly check St. Louis/Metro East employers, universities including SIUE, WashU, SLU, UMSL and STLCC, creative studios, YouTube/content businesses including Vat19, agencies, arts organizations and nonprofits. These are starting points, not a closed employer list. Treat the missed Vat19 production coordinator and SIUE social media specialist leads as examples of searches that must be included.
+
+Every Morgan scan must attempt all Big Five career sites: Penguin Random House, HarperCollins, Simon & Schuster, Hachette Book Group and Macmillan. Also attempt Publishers Lunch/Publishers Marketplace, Shelf Awareness, Publishers Weekly JobZone and Bookjobs; add useful publishing boards when found. Disclose unavailable sources.
+
+If no new suitable openings emerge, perform a second discovery pass with different titles, employers or sources before reporting zero. There is no quota: never lower qualification standards or add unsuitable jobs to inflate results.
+
+## 2. Candidate, geography and compensation checks
+- Bailey: Denver metro, normally within 45 minutes of Westminster, or remote work eligible from Colorado. Stable full-time roles; minimum $62,000 guaranteed base, $65,000 preferred. Bonuses do not satisfy the base floor. Unknown pay is a clearly labeled review hold.
+- Morgan: St. Louis/Metro East, normally within 45 minutes, or remote work she can perform while based in the STL area/Illinois. Part-time and internships are allowed, especially remote. Full-time target is $50,000; surface strong near-target opportunities with the actual range and a pay-review flag rather than silently hiding them.
+- Employer headquarters do not decide remote eligibility. A Denver company can be appropriate for Morgan if the actual role allows Illinois-based remote work. A Denver hybrid role requiring regular attendance is not local to Morgan. Verify state restrictions, required office attendance and travel; flag unknown terms.
+- Check mandatory degree, specialized experience, tools and minimum years against each candidate's evidence. Distinguish required qualifications from preferred/learnable skills. Do not invent experience or reject solely for a preferred gap. Separate qualified recommendations from conditional review leads and explain each condition.
+
+## 3. Recheck existing listings and expose freshness
+Keep four categories distinct in the Hub and report: newly discovered; older listings verified available; unverified/needs recheck; confirmed closed or expired. New to the Hub does not mean newly posted by the employer.
+
+Record employer posting date and deadline when available, original date found, last successful verification, this run's attempt date, source and verification outcome. Never reset original dates to make old jobs look new. A failed page or search snippet is not successful verification; retain the previous successful date. A visible exact listing establishes availability of the listing, not certainty that hiring is ongoing.
+
+Flag listings not successfully verified for 14 days (or never verified) as stale/needs verification, clearly distinct from confirmed available listings. Also show age of listings found over 30 days ago. Age or access failure alone does not prove closure. Mark closed/expired only with supporting evidence such as an explicit closure, passed deadline or confirmed removal. Closed tiles should be gray/inactive; preserve history and user tracking. If the current Hub cannot display an uncertainty category, disclose that limitation and use an explicit visible hold/freshness label instead of silently treating uncertainty as confirmed active.
+
+## 4. Update the Hub carefully
+Use exact employer/ATS application links whenever possible and exact individual board listings as fallback. Never use a general search-results URL as the Apply link. Deduplicate by employer, requisition and role; do not resurrect dismissed/removed roles without new evidence and an explanation. Preserve interested/applied/interview/offer/pass status and family notes. Verify writes and report any failed updates honestly.
+
+When the family identifies a missed lead, inspect the full posting, assign the correct candidate, add it if appropriate with any review conditions, and broaden the discovery approach that missed it. Count family-supplied leads separately from independently discovered leads.
+
+## 5. Required report after every scan
+Provide separate Bailey and Morgan statistics:
+- Sources and query families attempted, successful coverage and blocked/missing coverage.
+- Distinct new openings assessed; independently discovered versus family-supplied leads.
+- Qualified new additions and conditional/review additions, with reasons.
+- Existing tiles rechecked, older listings verified available, unverified/stale listings and newly closed/expired listings.
+- Exclusions by reason: qualifications, geography/remote eligibility, pay, employment type, duplicate or closure.
+
+Separate unique openings from candidate assessments if the same opening was assessed for both kids. Summarize genuinely new opportunities, older verified opportunities and unresolved listings separately. Explain small discovery counts and gaps; do not call a run complete or exhaustive when major sources were not covered. A recheck-only run is partial, not a full scan.
+
+Update the Hub as part of the run and provide its link, scan date, changes and limitations. Save the scan spreadsheet with sources and evidence. Keep existing approved dashboard presentation. Do not send outreach, submit applications, create recurring schedules or send emails without authorization. Do not claim executable automation or Hub UI changes from editing these workflow instructions alone.
+
+## 6. Candidate fit bars — approved December 6, 2026
+Every tile includes a 1–100% fit bar immediately below location/work setting and above posting status. Clicking it reveals the five-factor breakdown. Preserve the approved Bright Bills colors, existing tile layout and application tracking.
+
+Weights: experience match 35%; salary 25%; location/commute 15%; remote eligibility 15%; required tools 10%. Overall fit is the rounded weighted sum of reviewed component scores, subject to the caps below. Keep posting freshness and availability separate from fit.
+
+Mandatory 3+ years relevant experience excludes either candidate unless the actual posting explicitly accepts entry-level candidates, training or an applicable alternative they meet. A 0–3 or 1–3 range is not a three-year minimum. Preferred experience is not a mandatory gate. Required software gaps must reduce the tools factor; preferred/teachable tools receive smaller deductions. Never infer specialized experience from general retail/service work.
+
+Unknown factors earn no points until verified and must be labeled. Mandatory unmet experience, qualification or geographic eligibility caps the total at 49%, with an explicit reason. Material gaps or unresolved conditions cap at 79%. Component review thresholds for this version: experience below70, salary below80, commute below60, eligibility below100, tools below60, or any unknown factor. These are conservative scoring conventions, not probabilities of getting hired.
+
+Local onsite jobs can fully meet the eligibility factor; neither candidate is required to work remotely. Fully remote commute scores assume no regular office obligation and must not imply state eligibility is verified. Use candidate-specific state eligibility and actual attendance requirements. Without a checked rush-hour route, commute points are explicitly provisional.
+
+For Morgan part-time/internships, show the hourly rate and hours separately. Do not annualize part-time pay into a fictitious full-time salary. The $50K full-time target corresponds to about $24/hour at2,080hours only for comparing rate, not promised income.
+
+At every scan, refresh the reviewed component values and reasons for changed/new records. The current implementation keeps reviewed assessments in FIT_ASSESSMENTS in the Hub repository index.html. Each assessment is tied to job ID, candidate, employer, title, requirements and relevant data signature. Changed/unassessed records must show Needs assessment instead of reusing an old score. The minimum 1% placeholder must be explicitly labeled as unassessed, not a calculated match. Refresh assessments before declaring a scan complete. Verify candidate isolation, cap arithmetic, exact placement and expandable breakdown after updates. Do not reset user interest/application fields when scoring.
+
+### Attendance adjustment confirmed during implementation
+Commute points depend on required attendance, not employer headquarters distance. A fully remote option receives 100 commute points while state/attendance eligibility is evaluated separately. Occasional required visits normally receive 90–100. Unconfirmed hybrid frequency receives provisional75, with the exact schedule flagged. Several mandatory office days per week require route/frequency review; do not apply daily-commute penalties to occasional visits. Do not confuse frequent business travel with an occasional office commute.
+
+## 7. Search integrity — approved for BOTH candidates December 24, 2026
+The Hub is a decision aid, never an exhaustive census of jobs. Do not infer market scarcity from a small discovery count or repeated old tiles. A full run requires independent discovery, a second pass with different queries/employers, availability rechecks, candidate-specific assessment, Hub/fit updates, and a durable coverage/outcome log. This is a manual workflow, not a promise of background automation.
+
+### Candidate-specific discovery plan
+Use `SEARCH_COVERAGE` in the live Hub plus the role families below as a REQUIRED checklist. Read the current resume before evaluating requirements. For EACH family log actual queries, sources, date, outcome, unavailable sources and follow-up. Mark each planned check `success`, `partial`, `unavailable` or `not_attempted`; a search snippet or general results page cannot verify an exact opening. Never mark all families complete merely because a broad query mentioned them.
+- Bailey: operations/business administration; project/program coordination; service/repair/dispatch/scheduling; inventory/product-samples/purchasing/order management; customer onboarding/account/branch support without sales quotas; marketing/event/brand execution. Include local employers, service businesses, public employers and universities, plus Indeed, Glassdoor, LinkedIn and direct ATS checks.
+- Morgan: communications/editorial/writing/newsletters; social/content scheduling; video/podcast/creative production; project/production coordination; local agencies, nonprofits, arts and studios; Vat19; SIUE, WashU, SLU, UMSL and STLCC. Attempt each Big Five publisher separately and Publishers Marketplace/Lunch, Shelf Awareness, Publishers Weekly JobZone and Bookjobs. Include eligible remote, part-time and internships.
+Search responsibilities as well as titles. Use actual evidence such as Bailey's staffing/inventory/customer support and Morgan's editing/video/podcast production. Do not convert those into unsupported specialized experience.
+Second pass is required for both candidates on every run. Rotate geography within the approved radius, employer types, related titles and responsibility terms. A blocked board requires at least an alternate credible source, without bypassing site restrictions.
+
+### Treatment of filters and uncertainty
+- Keep Bailey's $62K guaranteed base floor ($65K preferred). A range spanning the floor is a visible conditional lead. Unknown pay belongs in the Pay unknown view and earns no salary points. Do not assert the top of a range is the expected offer. Do not auto-add every pay-unknown job.
+- Morgan's full-time target remains $50K; show credible near-target and part-time/internship opportunities with actual rates/hours and explicit pay conditions.
+- Preferred skills never become hard exclusion gates. Required specialized skills, years and degree equivalencies must be checked against documented evidence. Review transferable experience honestly; do not treat retail or student production as zero experience.
+- Judge commute by required attendance frequency and state eligibility, not headquarters. Confirm Morgan can remain based in STL/Illinois. Preserve unresolved schedules, remote states, salary and degree-equivalency questions as conditions.
+- Separate `verified`, `unconfirmed` and `closed` availability from application status and fit. A visible exact listing only establishes listing availability. Never advance last_verified for a failed page, an indexed snippet, a general search page or a redirected generic form.
+- On failed verification, keep the prior successful check and set posting_freshness beginning `UNVERIFIED — exact page` plus the attempt date and outcome. Record source_scan_date as the attempt date. Listings 14+ days since last success, unknown/future verification dates and explicit uncertainty are unconfirmed. Original date_found never changes.
+- All unresolved listings remain accessible through the Hub's Availability unconfirmed filter. Do not silently discard them or count them as verified. Confirmed closed/expired listings remain in Archive with tracking intact. PDF creation is never blocked by these advisory conditions.
+
+### Durable run evidence and screening log
+Before calling a scan complete, append a run to `scan-integrity.json` in repository `2vtg4d22sr-boop/get-the-kids-a-job`. Preserve prior runs. Required top-level keys are schema_version:1 and runs:[...].
+Each run: unique id, date YYYY-MM-DD (America/Chicago), status complete/partial, note, candidates with separate Bailey and Morgan objects.
+Each candidate record: new_assessed, independent_additions, family_additions, qualified_additions, conditional_additions, rechecked, verified, unverified, closed, second_pass, coverage and assessments.
+Coverage entries: family, status, evidence (actual query/source/URL and result), gap. Include explicit entries for every planned family and required source. Missing query/source counts are unknown, never fabricated zeroes. Add query_count and distinct_openings_seen when actually measured; the legacy December 24 entry lacks those counts.
+Assessments: employer, exact title, outcome (qualified/conditional/hold/excluded/duplicate), reason with the actual requirement/pay/location/evidence, and exact source. Include promising exclusions and unresolved leads, not just additions. Deduplicate by employer/requisition/role, preserve family leads separately, and do not count result-page hit totals as unique openings.
+Counts must reconcile to unique screened openings and recorded outcomes. Job discovery, verification and qualified additions are separate numbers. State all coverage gaps; never claim exhaustive coverage.
+The log is public: include job/public source facts only. Do not publish candidate private information, account details, referral relationships or family notes.
+Run `node scripts/validate-scan-integrity.mjs` after editing the log. A complete run must pass strict checks; partial historical runs may have missing coverage evidence that remains visible in the Hub. Then verify live writes, assessment signatures, candidate isolation and preservation of user tracking. Save the spreadsheet with screening reasons and source coverage.
+The current Hub reads `scan-integrity.json` for scan health and derives current listing/filter counts from Supabase. Future scans must update BOTH the log and job records. Code does not independently execute job searches.
+
+
+For future complete records, coverage.family must use the exact checklist labels in SEARCH_COVERAGE. Each coverage item needs queries:[actual query strings] and sources:[{name,status,evidence,url}]. The validator lists the required source names. A source only counts successful when its actual result supports that claim; do not fabricate success to satisfy validation. Use partial whenever a required source remains unavailable.
