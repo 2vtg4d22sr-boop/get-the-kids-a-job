@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "id": "2026-12-24-manual",
+      "date": "2026-12-24",
+      "status": "partial",
+      "note": "December 24 results preserved. Source-by-source query totals were not recorded; unavailable sources and unverified listings prevent a complete-coverage claim.",
+      "candidates": {
+        "Bailey": {
+          "new_assessed": 5,
+          "independent_additions": 1,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 1,
+          "rechecked": 25,
+          "verified": 8,
+          "unverified": 17,
+          "closed": 0,
+          "second_pass": true,
+          "coverage": [
+            {
+              "family": "Operations / business / project / logistics / client services / marketing",
+              "status": "partial",
+              "evidence": "7 query families across two passes; exact employer/board checks. Indeed, Glassdoor, LinkedIn, VF, universities, city employer searches",
+              "gap": "ATS and some exact pages unavailable"
+            }
+          ],
+          "assessments": [
+            {
+              "company": "The North Face / VF",
+              "title": "Global Brand Operations & Product Samples",
+              "outcome": "Added conditional lead",
+              "reason": "Confirm $62K+ offer and current availability",
+              "source": "https://vfc.wd5.myworkdayjobs.com/en-US/vfc_usca_invite/job/USCA--USA--Colorado--Denver-HQ---VFC/The-North-Face--Coordinator--Global-Brand-Operations---Product-Samples_R-20261002-0027-2"
+            },
+            {
+              "company": "Sunrise Senior Living",
+              "title": "Assisted Living Coordinator",
+              "outcome": "Excluded: qualifications",
+              "reason": "Requires healthcare or assisted-living experience",
+              "source": "https://www.indeed.com/q-assisted-living-coordinator-l-westminster%2C-co-jobs.html"
+            },
+            {
+              "company": "Magnite",
+              "title": "Office Manager",
+              "outcome": "Excluded: qualifications",
+              "reason": "Requires two years of facilities maintenance experience",
+              "source": "https://simplify.jobs/p/3ead7a98-8cb6-45b5-8bbe-02cc89b4aeb0/Office-Manager"
+            },
+            {
+              "company": "San Marino Retirement Community",
+              "title": "Business Office Manager",
+              "outcome": "Hold: unverified",
+              "reason": "No exact employer posting verified; salary uncertain",
+              "source": "https://www.snagajob.com/find-jobs/c-san%2Bmarino%2Bretirement%2Bcommunity%2Cx-full%2Btime"
+            },
+            {
+              "company": "The North Face / VF",
+              "title": "Merchandising Coordinator",
+              "outcome": "Excluded: deadline",
+              "reason": "Employer indexed deadline December 4, 2026",
+              "source": "https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--Colorado--Denver-HQ---VFC/The-North-Face--Merchandising-Coordinator--Collaborations--Energy---Speed_R-20261115-0006-2"
+            }
+          ]
+        },
+        "Morgan": {
+          "new_assessed": 6,
+          "independent_additions": 1,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 1,
+          "rechecked": 20,
+          "verified": 6,
+          "unverified": 14,
+          "closed": 0,
+          "second_pass": true,
+          "coverage": [
+            {
+              "family": "Communications / social / editorial / video / creative production",
+              "status": "partial",
+              "evidence": "Local employer and university queries; exact board checks. SIUE, WashU, SLU, UMSL, STLCC, Vat19, City of St Louis",
+              "gap": "No new exact university or Vat19 opening verified"
+            },
+            {
+              "family": "Big Five publishers",
+              "status": "partial",
+              "evidence": "All five attempted. PRH, HarperCollins, Simon & Schuster, Hachette, Macmillan",
+              "gap": "Indexed roles found; several ATS pages did not render; no STL-eligible new publishing role verified"
+            },
+            {
+              "family": "Publishing boards",
+              "status": "partial",
+              "evidence": "All four attempted. Publishers Marketplace/Lunch, Shelf Awareness, Publishers Weekly JobZone, Bookjobs",
+              "gap": "Shelf Awareness robots block; other pages unavailable"
+            }
+          ],
+          "assessments": [
+            {
+              "company": "City of St. Louis",
+              "title": "OVP Communications Administrative Assistant I",
+              "outcome": "Added conditional lead",
+              "reason": "Confirm related degree acceptance and offer pay",
+              "source": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a"
+            },
+            {
+              "company": "St. Louis Community College",
+              "title": "Coordinator, Marketing & Communications",
+              "outcome": "Hold: unverified",
+              "reason": "Exact posting did not render; no inferred opening",
+              "source": "https://www.schooljobs.com/jobs?organization%5B0%5D=St.+Louis+Community+College+%28MO%29"
+            },
+            {
+              "company": "Hachette / Voracious",
+              "title": "Editorial Assistant",
+              "outcome": "Excluded: geography",
+              "reason": "Three days a week in New York office",
+              "source": "https://jobs.gem.com/hachette-book-group/am9icG9zdDqK5nxB9hqDLqxif71rECgt"
+            },
+            {
+              "company": "Penguin Random House",
+              "title": "Editorial Assistant, Ten Speed Press",
+              "outcome": "Excluded: geography",
+              "reason": "Hybrid NYC or Emeryville",
+              "source": "https://jobsearch.createyourowncareer.com/PRH_US/job/Emeryville-Editorial-Assistant%2C-Ten-Speed-Press-%28Hybrid-Emeryville%2C-CA-or-NYC%29/1466536433/"
+            },
+            {
+              "company": "Macmillan / Holt",
+              "title": "Editorial Assistant",
+              "outcome": "Hold: unverified",
+              "reason": "Third-party remote lead redirected; no exact employer listing verified",
+              "source": "https://movojobs.com/macmillan/jobs/remote-editorial-assistant-holt-20934837"
+            },
+            {
+              "company": "Simon & Schuster",
+              "title": "Associate Editor, Simon Spotlight",
+              "outcome": "Hold: unverified",
+              "reason": "Employer page did not render requirements or location",
+              "source": "https://jobs.dayforcehcm.com/simonschustr/CANDIDATEPORTAL/jobs/7857"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
