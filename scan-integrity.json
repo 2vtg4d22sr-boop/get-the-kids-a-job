@@ -152,8 +152,8 @@
           "new_assessed": 9,
           "independent_additions": 2,
           "family_additions": 0,
-          "qualified_additions": 1,
-          "conditional_additions": 1,
+          "qualified_additions": 0,
+          "conditional_additions": 2,
           "rechecked": 22,
           "verified": 10,
           "unverified": 12,
@@ -297,8 +297,8 @@
             {
               "company": "UBS",
               "title": "Client Associate",
-              "outcome": "qualified",
-              "reason": "$65K–$85K base; relevant customer-service/Office skills; financial services preferred. Exact Indeed visible. Employer template messages conflict; application and exact office should be confirmed.",
+              "outcome": "conditional",
+              "reason": "$65K–$85K base; customer-service background transfers and financial services preferred. Microsoft Office proficiency is required but not specified in resume; confirm tools and exact office. Exact Indeed visible; employer application has conflicting template messages.",
               "source": "https://www.indeed.com/viewjob?jk=c28089a18a8fdd87"
             },
             {
