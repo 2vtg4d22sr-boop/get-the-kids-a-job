@@ -655,6 +655,589 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-12-28-manual",
+      "date": "2026-12-28",
+      "status": "partial",
+      "note": "Two discovery passes for both candidates. 17 genuinely new openings assessed plus4 known/archived duplicates screened separately. Three conditional additions (2 Bailey,1 Morgan). 37 current nonarchived listings rechecked:17 exact listings visible and20 unconfirmed; no newly confirmed closure among those37. Required publisher/university ATS sources remain unavailable, so coverage is partial. Existing tracking and original discovery dates preserved.",
+      "duplicates": [
+        {
+          "candidate": "Bailey",
+          "company": "IQGeo",
+          "title": "Operations Coordinator",
+          "outcome": "duplicate",
+          "reason": "Existing archived ID38. Exact Indeed explicitly expired; not resurrected.",
+          "source": "https://www.indeed.com/viewjob?jk=b7a2611cd1851ca6"
+        },
+        {
+          "candidate": "Bailey",
+          "company": "Vantor",
+          "title": "Program Operations Coordinator (Hybrid)",
+          "outcome": "duplicate",
+          "reason": "Existing Passed ID57. Built In explicitly removed Dec11; no re-add.",
+          "source": "https://builtin.com/job/program-operations-coordinator-hybrid/12118956"
+        },
+        {
+          "candidate": "Morgan",
+          "company": "SIUE",
+          "title": "Social Media Specialist (CS27-156)",
+          "outcome": "duplicate",
+          "reason": "Existing expired ID79. Exact Indeed explicitly expired; family history retained.",
+          "source": "https://www.indeed.com/viewjob?jk=bf3da360a3b55aaf"
+        },
+        {
+          "candidate": "Morgan",
+          "company": "Macmillan / Henry Holt",
+          "title": "Editorial Assistant (HOLT)",
+          "outcome": "duplicate",
+          "reason": "Existing expired ID54. Indexed remote copy is not evidence of reopening; no resurrection.",
+          "source": "https://hiringcafe.com/job/editorial-assistant-holt-macmillan-publishers-new-york-city-new-york-19rnlunzrl4ecz4c"
+        }
+      ],
+      "candidates": {
+        "Bailey": {
+          "new_assessed": 11,
+          "independent_additions": 2,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 2,
+          "rechecked": 18,
+          "verified": 9,
+          "unverified": 9,
+          "closed": 0,
+          "second_pass": true,
+          "query_count": 27,
+          "distinct_openings_seen": 11,
+          "coverage": [
+            {
+              "family": "Operations and business support",
+              "queries": [
+                "Denver operations coordinator administrative inventory \"$65,000\" jobs",
+                "Denver \"operations coordinator\" \"$65,000\" -site:indeed.com -site:ziprecruiter.com",
+                "Denver \"Operations Coordinator\" \"65,000\" IQGeo",
+                "\"IQGeo\" \"Operations Coordinator\" Denver job",
+                "Denver operations administrator coordinator \"$65,000\" \"$75,000\" jobs",
+                "\"Denver\" \"Business Administrator\" \"two-year degree\" salary"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "status": "partial",
+                  "evidence": "Individual IQGeo expired; general discovery results not verification.",
+                  "url": "https://www.indeed.com/viewjob?jk=b7a2611cd1851ca6"
+                },
+                {
+                  "name": "Direct employers",
+                  "status": "partial",
+                  "evidence": "FORTÉ exact requisition available; exact office/classification still to confirm.",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009"
+                }
+              ],
+              "evidence": "FORTÉ $65K–$72K found; IQGeo archived duplicate and expired. No blanket experience exclusion.",
+              "gap": "Not all employer ATS inventories readable.",
+              "status": "partial"
+            },
+            {
+              "family": "Projects and programs",
+              "queries": [
+                "Denver project coordinator client service \"$62,000\" jobs entry level",
+                "Denver \"project coordinator\" \"entry\" salary -site:indeed.com",
+                "Swanson Rink project coordinator Denver 28.85 33 job",
+                "Olgoonik project coordinator Boulder 30 33 job",
+                "site:careers2-quanta.icims.com \"Olgoonik\" \"Project Coordinator\" Boulder",
+                "\"Olgoonik\" \"Project Coordinator\" \"Boulder\" jobs",
+                "\"Vantor\" \"Program Operations Coordinator\"",
+                "\"Swanson Rink\" \"Project Coordinator\" \"28.85\" \"33\"",
+                "Denver \"program coordinator\" \"business\" \"62,000\""
+              ],
+              "sources": [
+                {
+                  "name": "Glassdoor",
+                  "status": "partial",
+                  "evidence": "Residential-remodel role discovered through board details; employment type conflicts.",
+                  "url": "https://www.glassdoor.com/Job/project-coordinator-residential-jobs-SRCH_KO0%2C31.htm"
+                },
+                {
+                  "name": "Monster",
+                  "status": "partial",
+                  "evidence": "Exact Swanson posting readable; repeat fetch failed.",
+                  "url": "https://www.monster.com/job-openings/project-coordinator-denver-co--832c41a3-7680-48dd-9f6b-1a439e29c909"
+                }
+              ],
+              "evidence": "Swanson added conditionally. HBK below pay floor. Vantor already Passed and removed. Olgoonik requires construction-specific knowledge.",
+              "gap": "Swanson employer availability and $62K offer need confirmation.",
+              "status": "partial"
+            },
+            {
+              "family": "Inventory and purchasing",
+              "queries": [
+                "Broomfield Westminster \"operations\" \"coordinator\" \"salary\" careers",
+                "Westminster Broomfield inventory purchasing coordinator jobs salary 2026",
+                "Broomfield \"coordinator\" \"inventory\" careers Crocs Gogo",
+                "Claremont Foods Receiving Coordinator Westminster 32 36 requirements"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "status": "partial",
+                  "evidence": "Claremont discovered; existing Artifact and Halter exact listings visible.",
+                  "url": "https://www.indeed.com/viewjob?jk=d7bdef30f8f8418a"
+                },
+                {
+                  "name": "Crocs",
+                  "status": "unavailable",
+                  "evidence": "Exact inventory requisition not readable.",
+                  "url": "https://careers.crocs.com/jobs/associate-inventory-control-analyst-retail-stores-broomfield-co-us-80021-19169-jobs--broomfield--"
+                }
+              ],
+              "evidence": "Inventory and receiving responsibilities searched. Claremont excluded for heavy warehouse requirements. Existing applied inventory roles retained.",
+              "gap": "Crocs exact page inaccessible.",
+              "status": "partial"
+            },
+            {
+              "family": "Customer operations",
+              "queries": [
+                "Denver \"Client Service Associate\" \"$62,000\" BOK",
+                "Denver client onboarding coordinator customer operations jobs 65000",
+                "\"Vantage\" \"Onboarding Coordinator\" \"years\""
+              ],
+              "sources": [
+                {
+                  "name": "Direct employers",
+                  "status": "partial",
+                  "evidence": "Grantd exact page readable; UBS template not a successful job verification.",
+                  "url": "https://www.grantdequity.com/client-success-associate"
+                },
+                {
+                  "name": "Built In",
+                  "status": "success",
+                  "evidence": "Exact Vantage posting reports removed Oct3 2025.",
+                  "url": "https://builtin.com/job/onboarding-coordinator-na/7149995"
+                }
+              ],
+              "evidence": "Grantd retained. Harris Law and Vantage enticing search results were expired/removed.",
+              "gap": "UBS exact application/Indeed could not be confirmed today.",
+              "status": "partial"
+            },
+            {
+              "family": "Marketing execution",
+              "queries": [
+                "Denver service coordinator scheduling inventory marketing coordinator 65000 jobs",
+                "\"Denver\" \"marketing coordinator\" \"70,000\" \"experience\""
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "status": "partial",
+                  "evidence": "ProSource visible but below floor; NexCore expired.",
+                  "url": "https://www.indeed.com/viewjob?jk=cc50d7359f176bbd"
+                },
+                {
+                  "name": "LinkedIn",
+                  "status": "partial",
+                  "evidence": "Bright AV exact listing visible with pay/attendance contradictions versus older saved terms.",
+                  "url": "https://www.linkedin.com/jobs/view/production-coordinator-at-bright-av-4463091365"
+                }
+              ],
+              "evidence": "Marketing support and execution queried. Bright AV pay and required attendance corrected with family tracking preserved.",
+              "gap": "TNF employer page blank. No unsupported marketing-software claims.",
+              "status": "partial"
+            },
+            {
+              "family": "Employer coverage",
+              "queries": [
+                "site:jobs.colorado.edu \"coordinator\" \"2026\" \"salary\"",
+                "site:governmentjobs.com/careers \"Westminster\" \"coordinator\"",
+                "\"Denver\" \"Field Operations Coordinator\" \"Q3\" salary"
+              ],
+              "sources": [
+                {
+                  "name": "Public employers",
+                  "status": "partial",
+                  "evidence": "Westminster Fire exact posting checked and excluded for required technical knowledge; Adams conference role deadline passed.",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/jobs/newprint/5582753"
+                },
+                {
+                  "name": "Universities",
+                  "status": "unavailable",
+                  "evidence": "University of Colorado site could not be fetched; search did not establish a cleared exact role.",
+                  "url": "https://jobs.colorado.edu/"
+                },
+                {
+                  "name": "Direct employers",
+                  "status": "partial",
+                  "evidence": "DH Pace and CLEAR exact pages available; several ATS blank or unavailable.",
+                  "url": "https://job-boards.greenhouse.io/dhpace/jobs/5493503008"
+                }
+              ],
+              "evidence": "Second pass rotated municipalities, universities, business administration and local inventory/service employers.",
+              "gap": "University and several ATS checks incomplete.",
+              "status": "partial"
+            }
+          ],
+          "assessments": [
+            {
+              "company": "FORTÉ",
+              "title": "Business Administrator",
+              "outcome": "conditional",
+              "reason": "$65K–$72K; business degree is an explicit alternative to three years. Confirm full-time schedule, exact commute and notary eligibility.",
+              "source": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009"
+            },
+            {
+              "company": "Swanson Rink",
+              "title": "Project Coordinator",
+              "outcome": "conditional",
+              "reason": "Degree and training-based entry route align. $28.85–$33/hour spans $62K floor only above $29.81/hour at 40 hours. Exact employer availability and commute need confirmation; Monster readable earlier, repeat fetch failed.",
+              "source": "https://www.monster.com/job-openings/project-coordinator-denver-co--832c41a3-7680-48dd-9f6b-1a439e29c909"
+            },
+            {
+              "company": "HBK Engineering / Quanta",
+              "title": "Associate Project Coordinator",
+              "outcome": "excluded",
+              "reason": "Employer result gives $22–$28/hour, below $62K base even at maximum. Direct page fetch later unavailable. Exclusion is pay, not a lack of transferable experience.",
+              "source": "https://careers2-quanta.icims.com/jobs/18958/associate-project-coordinator/job?in_iframe=1"
+            },
+            {
+              "company": "Olgoonik",
+              "title": "Project Coordinator",
+              "outcome": "excluded",
+              "reason": "$30–$33/hour is promising, but posting requires commercial-construction knowledge and reading/interpreting plans, plus MS Project. Those specialized capabilities are not documented; full employer application could not be verified.",
+              "source": "https://www.candidatejobs.com/job/hgcEFJCnF/project-coordinator"
+            },
+            {
+              "company": "Mile High Remodel",
+              "title": "Project Coordinator — Residential Remodeling",
+              "outcome": "hold",
+              "reason": "No construction experience required and $25–$35/hour spans floor. Board labels part-time, conflicting with stable full-time requirement; no cleared individual employer application. Do not add as a full-time recommendation.",
+              "source": "https://www.glassdoor.com/Job/project-coordinator-residential-jobs-SRCH_KO0%2C31.htm"
+            },
+            {
+              "company": "Vantage Data Centers",
+              "title": "Onboarding Coordinator, NA",
+              "outcome": "excluded",
+              "reason": "Exact Built In posting explicitly removed Oct 3, 2025. Search snippets still repeat attractive $70K–$80K; not a current opening.",
+              "source": "https://builtin.com/job/onboarding-coordinator-na/7149995"
+            },
+            {
+              "company": "The Harris Law Firm",
+              "title": "Client Intake & Experience Coordinator (WeCare Concierge)",
+              "outcome": "excluded",
+              "reason": "Exact Indeed posting explicitly expired despite $65K–$72K. Do not add from still-indexed search text.",
+              "source": "https://www.indeed.com/viewjob?jk=a5febb1327fbc447"
+            },
+            {
+              "company": "Claremont Foods",
+              "title": "Receiving Coordinator",
+              "outcome": "excluded",
+              "reason": "$32–$36/hour fits pay, but this is warehouse work requiring forklift certification, 75-pound lifting and prolonged standing, with prior warehouse/Plex experience. Outside non-heavy-warehouse direction.",
+              "source": "https://jooble.org/jdp/4287064839196845751"
+            },
+            {
+              "company": "City of Westminster",
+              "title": "Technical Services Coordinator - Fire",
+              "outcome": "excluded",
+              "reason": "Current opening and high salary, but requires thorough hardware programming and software/field-reporting knowledge. General coordination background does not meet these technical requirements.",
+              "source": "https://www.governmentjobs.com/careers/westminsterco/jobs/newprint/5582753"
+            },
+            {
+              "company": "Adams County",
+              "title": "Conference Center Coordinator",
+              "outcome": "excluded",
+              "reason": "Exact employer deadline Nov 11, 2026 passed. Hiring range $43,369.96–$49,875.45 is also below floor.",
+              "source": "https://www.governmentjobs.com/careers/adams/jobs/newprint/5533709"
+            },
+            {
+              "company": "NexCore Group",
+              "title": "Integrated Marketing Coordinator",
+              "outcome": "excluded",
+              "reason": "Exact Indeed posting explicitly expired. Also requires Monday.com, Sprout, Adobe and marketing technology proficiency not established by retail campaign implementation.",
+              "source": "https://www.indeed.com/viewjob?jk=cc50d7359f176bbd"
+            }
+          ]
+        },
+        "Morgan": {
+          "new_assessed": 6,
+          "independent_additions": 1,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 1,
+          "rechecked": 19,
+          "verified": 8,
+          "unverified": 11,
+          "closed": 0,
+          "second_pass": true,
+          "query_count": 35,
+          "distinct_openings_seen": 6,
+          "coverage": [
+            {
+              "family": "Communications and editorial",
+              "queries": [
+                "St Louis communications content production coordinator jobs entry level",
+                "St Louis \"communications coordinator\" jobs salary -site:indeed.com",
+                "\"St. Louis\" \"Communications, Events and Administrative Coordinator\" job",
+                "\"Washington University\" \"JR98471\"",
+                "\"WashU\" \"Communications, Events\" \"JR98471\""
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "status": "partial",
+                  "evidence": "City OVP exact listing visible.",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a"
+                },
+                {
+                  "name": "WashU",
+                  "status": "unavailable",
+                  "evidence": "Saved exact Workday listings blank/inaccessible; new Physics role only syndicated.",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/en-US/External/job/Marketing-Coordinator--ACE---University-Advancement_JR96673"
+                }
+              ],
+              "evidence": "Editorial/admin variants searched. New WashU Physics lead held for current employer verification.",
+              "gap": "Syndication alone did not establish availability or all minimum qualifications.",
+              "status": "partial"
+            },
+            {
+              "family": "Social and digital content",
+              "queries": [
+                "St Louis \"content\" \"coordinator\" jobs -site:indeed.com -site:ziprecruiter.com",
+                "St Louis \"Marketing Creative Coordinator\" \"Build-A-Bear\" requirements",
+                "\"Build-A-Bear\" \"Marketing Creative Coordinator\" careers",
+                "\"St Charles\" \"Media Production Assistant\" jobs salary"
+              ],
+              "sources": [
+                {
+                  "name": "LinkedIn",
+                  "status": "success",
+                  "evidence": "Employer-posted exact Build-A-Bear listing readable, including required and preferred qualifications.",
+                  "url": "https://www.linkedin.com/jobs/view/marketing-creative-coordinator-at-build-a-bear-workshop-4491516540"
+                },
+                {
+                  "name": "Indeed",
+                  "status": "partial",
+                  "evidence": "Build-A-Bear exact listing available; salary omitted. Old SIUE listing expired.",
+                  "url": "https://www.indeed.com/viewjob?jk=4daf5cecbee92f6e"
+                }
+              ],
+              "evidence": "Build-A-Bear added with pay, experience-duration, schedule and hours conditions. Treasurer social role verified on employer page.",
+              "gap": "Build-A-Bear compensation unknown; competing full-/part-time labels.",
+              "status": "partial"
+            },
+            {
+              "family": "Video and creative production",
+              "queries": [
+                "St Louis video editor production coordinator nonprofit arts jobs entry level",
+                "\"CN Studios\" \"Production\" \"Assistant\" jobs St Louis",
+                "site:cn-video.com careers studio assistant",
+                "\"CN Studios\" \"Studio Assistant\" indeed viewjob"
+              ],
+              "sources": [
+                {
+                  "name": "Glassdoor",
+                  "status": "partial",
+                  "evidence": "Discovery searches returned creative/production role families, no newly cleared exact listing from this board.",
+                  "url": "https://www.glassdoor.com/Job/saint-louis-communications-coordinator-jobs-SRCH_IL.0%2C11_IC1131270_KO12%2C38.htm"
+                },
+                {
+                  "name": "Direct employers",
+                  "status": "partial",
+                  "evidence": "TwentyThree exact social/video posting available; Aligned Media not readable.",
+                  "url": "https://www.heytwentythree.com/careers-social-media"
+                }
+              ],
+              "evidence": "Second pass used studios, video/podcast support and municipal multimedia. CN Studios and City StCharles held for exact verification.",
+              "gap": "No current exact employer detail established for the two production holds.",
+              "status": "partial"
+            },
+            {
+              "family": "Local employers",
+              "queries": [
+                "Edwardsville SIUE social media specialist Vat19 project coordinator careers",
+                "St Louis marketing communications coordinator STLCC entry level jobs",
+                "site:careers.stlcc.edu \"Marketing\" \"Coordinator\"",
+                "site:siue.edu \"Social Media Specialist\" employment",
+                "site:vat19.com \"jobs\" \"Project Coordinator\"",
+                "site:careers.stlcc.edu \"marketing\" communications coordinator",
+                "site:umsl.edu employment communications coordinator 60962",
+                "\"SIUE\" \"Social Media Specialist\" jobs",
+                "\"Vat19\" \"Project Coordinator\" \"Glassdoor\"",
+                "site:theromegroup.com \"Communications\" \"Coordinator\" \"2026\""
+              ],
+              "sources": [
+                {
+                  "name": "Vat19",
+                  "status": "unavailable",
+                  "evidence": "Employer jobs page inaccessible. Known family lead already closed; no reopening evidence.",
+                  "url": "https://www.vat19.com/jobs.cfm"
+                },
+                {
+                  "name": "SIUE",
+                  "status": "partial",
+                  "evidence": "Exact old Indeed requisition CS27-156 explicitly expired.",
+                  "url": "https://www.indeed.com/viewjob?jk=bf3da360a3b55aaf"
+                },
+                {
+                  "name": "SLU",
+                  "status": "unavailable",
+                  "evidence": "Both exact Workday pages blank; Enrollment Indeed also inaccessible.",
+                  "url": "https://slu.wd5.myworkdayjobs.com/careers/job/SLU-Saint-Louis-MO/Digital-Content-Specialist--Enrollment-_2026-10212"
+                },
+                {
+                  "name": "UMSL",
+                  "status": "unavailable",
+                  "evidence": "Exact saved LinkedIn page inaccessible; indexed university pages not exact openings.",
+                  "url": "https://www.linkedin.com/jobs/view/communications-coordinator-dean-s-assistant-at-university-of-missouri-saint-louis-4492222298"
+                },
+                {
+                  "name": "STLCC",
+                  "status": "unavailable",
+                  "evidence": "Career home and search endpoint inaccessible.",
+                  "url": "https://careers.stlcc.edu/"
+                },
+                {
+                  "name": "The Rome Group",
+                  "status": "partial",
+                  "evidence": "Exact Peter & Paul role visible; communications board queried.",
+                  "url": "https://www.theromegroup.com/job/48472/peter-paul-community-services-st-louis-city-22-development-communications-coordinator/"
+                }
+              ],
+              "evidence": "Named universities, Vat19, agencies, studios, municipal and nonprofit sources attempted. SIUE not re-added from stale search text.",
+              "gap": "Several required local employer ATS sources unavailable.",
+              "status": "partial"
+            },
+            {
+              "family": "Big Five publishers",
+              "queries": [
+                "site:jobs.createyourowncareer.com \"remote\" \"assistant\" \"Penguin Random House\"",
+                "site:careers-harpercollins.icims.com \"remote\" \"assistant\"",
+                "site:jobs.gem.com/hachette-book-group \"remote\" \"assistant\"",
+                "site:recruiting.ultipro.com/HOL1002HPHM \"remote\" \"assistant\"",
+                "site:jobsearch.createyourowncareer.com \"Penguin Random House\" \"Remote\" \"Assistant\"",
+                "HarperCollins careers editorial assistant remote Illinois",
+                "Simon Schuster careers editorial assistant remote internship",
+                "Macmillan publishers remote editorial assistant job Illinois",
+                "\"Hachette\" \"Marketing & Operations Associate\" \"Social Commerce\""
+              ],
+              "sources": [
+                {
+                  "name": "Penguin Random House",
+                  "status": "partial",
+                  "evidence": "Official corporate index showed10 openings; remote associate editor checked at discovery stage, not an entry assistant match. Not an exhaustive state-eligible search.",
+                  "url": "https://jobsearch.createyourowncareer.com/PRH_US/go/PRH_US_Publishing_and_Corporate/9793801/?locale=en_US"
+                },
+                {
+                  "name": "HarperCollins",
+                  "status": "unavailable",
+                  "evidence": "iCIMS index and exact People Coordinator inaccessible; indexed HR lead held.",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search?ss=1"
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "status": "unavailable",
+                  "evidence": "Official careers landing readable; linked Dayforce career portal inaccessible.",
+                  "url": "https://www.dayforcehcm.com/CandidatePortal/en-US/simonschustr"
+                },
+                {
+                  "name": "Hachette",
+                  "status": "partial",
+                  "evidence": "Official landing readable and indexed remote roles found; Gem index/detail pages blank or inaccessible.",
+                  "url": "https://jobs.gem.com/hachette-book-group/"
+                },
+                {
+                  "name": "Macmillan",
+                  "status": "unavailable",
+                  "evidence": "Official landing readable; linked UKG returned unsupported-browser page.",
+                  "url": "https://recruiting.ultipro.com/HOL1002HPHM/JobBoard/be27b89b-3cb9-491f-a1b0-42f8b077a9dd/"
+                }
+              ],
+              "evidence": "All Big Five individually attempted. Hachette social-commerce and Harper people-role leads held; Macmillan HOLT expired duplicate not resurrected.",
+              "gap": "Current role inventories and Illinois eligibility could not be fully verified. No claim that no eligible publisher jobs exist.",
+              "status": "partial"
+            },
+            {
+              "family": "Publishing boards",
+              "queries": [
+                "site:shelf-awareness.com/jobboard remote editorial assistant",
+                "site:jobzone.publishersweekly.com remote assistant internships",
+                "site:bookjobs.com \"remote\" \"internship\""
+              ],
+              "sources": [
+                {
+                  "name": "Publishers Marketplace",
+                  "status": "partial",
+                  "evidence": "Board readable but fetched snapshot says10 months old and February dates; not accepted as current complete coverage.",
+                  "url": "https://www.publishersmarketplace.com/jobs/index.cgi"
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "status": "unavailable",
+                  "evidence": "Direct board inaccessible; search tool reports robots restriction.",
+                  "url": "https://www.shelf-awareness.com/jobboard"
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "status": "unavailable",
+                  "evidence": "Direct board inaccessible and search did not establish current exact eligible openings.",
+                  "url": "https://jobzone.publishersweekly.com/"
+                },
+                {
+                  "name": "Bookjobs",
+                  "status": "unavailable",
+                  "evidence": "Direct board inaccessible.",
+                  "url": "https://bookjobs.com/"
+                }
+              ],
+              "evidence": "All required boards attempted with alternative searches; no current cleared Illinois-eligible addition established.",
+              "gap": "Unavailable boards and stale snapshots prevent full-coverage claim.",
+              "status": "partial"
+            }
+          ],
+          "assessments": [
+            {
+              "company": "Build-A-Bear Workshop",
+              "title": "Marketing Creative Coordinator",
+              "outcome": "conditional",
+              "reason": "Creative production/editorial coordination is relevant; one-year minimum needs combined-experience confirmation. Pay unknown. Employer LinkedIn full-time conflicts with CareerBuilder part-time; confirm hybrid days/hours.",
+              "source": "https://www.linkedin.com/jobs/view/marketing-creative-coordinator-at-build-a-bear-workshop-4491516540"
+            },
+            {
+              "company": "Washington University in St. Louis",
+              "title": "Communications, Events and Administrative Coordinator — Arts and Sciences, Physics",
+              "outcome": "hold",
+              "reason": "Promising writing/event role JR98471; indexed range $21.17–$32.85/hour at 37.5 hours/week spans target. Full current employer requisition and minimum qualifications not verified; do not add from syndication alone.",
+              "source": "https://www.newsletterjobs.io/jobs/795503013-communications-events-and-administrative-coordinator-washington-university-department-of-physics"
+            },
+            {
+              "company": "CN Video Production / CN Studios",
+              "title": "Freelance Studio Assistant",
+              "outcome": "hold",
+              "reason": "Entry production route aligns with podcast and film work. Indexed $15–$23/hour, freelance/part-time; exact current employer or individual Indeed application not established. Needs hours/pay/availability verification.",
+              "source": "https://bebee.com/us/jobs/freelance-studio-assistant-cn-video-production-cn-studios-mo--appcast-13509_100352112"
+            },
+            {
+              "company": "City of St. Charles",
+              "title": "Media Production Assistant — Part Time",
+              "outcome": "hold",
+              "reason": "Professional/academic multimedia experience is accepted; no guaranteed hours and no benefits. Exact LinkedIn page inaccessible and pay/commute not established. Hold rather than recommend as current.",
+              "source": "https://www.linkedin.com/jobs/view/media-production-assistant-part-time-at-city-of-st-charles-mo-4463613895"
+            },
+            {
+              "company": "HarperCollins",
+              "title": "People Coordinator (Remote US)",
+              "outcome": "hold",
+              "reason": "Remote US people-operations lead found; exact employer detail inaccessible. HR/payroll data duties are not the creative/publishing track and minimum qualifications/pay/state eligibility not cleared.",
+              "source": "https://careers-harpercollins.icims.com/jobs/5812/coordinator%2C-people-%28remote-us%29/job?hub=7&in_iframe=1"
+            },
+            {
+              "company": "Hachette Book Group",
+              "title": "Marketing & Operations Associate — Social Commerce",
+              "outcome": "hold",
+              "reason": "Indexed remote social-commerce role; e-commerce operations experience and Excel are called out. Exact Gem page blank, Illinois eligibility and current pay not verified. Do not infer e-commerce expertise from social content work.",
+              "source": "https://jobs.gem.com/hachette-book-group/am9icG9zdDrtezvDHUX-44KEoJ9ehnJQ"
+            }
+          ]
+        }
+      }
     }
   ]
 }
