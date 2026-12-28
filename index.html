@@ -32,8 +32,52 @@
 .scan-health>details.scan-health-toggle>summary{font-size:16px;padding:2px 0}.scan-health-content{padding-top:12px}.scan-health-toggle-button{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:0;border:0;background:transparent;color:var(--blue);font:inherit;font-size:16px;font-weight:850;text-align:left;cursor:pointer;min-height:44px}.scan-health-toggle-button span{border:1px solid var(--blue);border-radius:999px;padding:8px 14px;font-size:12px}.scan-health-content[hidden]{display:none!important}.scan-health-content .searchsettings{box-shadow:none;border:1px solid #e8eef0;margin:14px 0;padding:12px;border-radius:14px}.tile-badge-row{flex-wrap:nowrap;align-items:center;margin-bottom:12px;gap:8px}.tile-badge-row .archiveowner{margin:0;align-self:center;flex:0 0 auto}.tile-badge-row .topbadges{flex:0 1 auto;flex-wrap:nowrap;overflow:hidden}.tile-badge-row .pill{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.card>.added-date{text-align:right;margin:0 0 6px}.card>.company{margin-top:0}.tile-company-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.tile-company-row .company{min-width:0;overflow-wrap:anywhere}.tile-company-row .added-date{flex:0 0 auto;text-align:right;margin:0;font-size:12px}.tile-badge-row{margin-bottom:12px}.application-date{font-size:13px;color:var(--blue);margin:0 0 12px}
 /* Compact family hub */
 header,.wrap{max-width:1120px}h1{font-size:clamp(28px,4vw,38px)}.summary{display:none}.candidate-switch{margin-top:0}.hub-tabs{margin:22px 0 18px}.hub-tabs .tab{background:transparent}.hub-tabs .tab.active{background:white;color:var(--blue);box-shadow:0 3px 8px #21339910}.result-line{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;color:var(--muted);font-size:14px}.result-line>div{display:flex;gap:16px;align-items:center}.card{padding:24px;min-height:0;cursor:default}.card .title{font-size:23px}.card .meta{font-size:15px;line-height:1.5}.archiveowner{font-size:14px}.pill{font-size:13px}.fitbox{background:transparent;padding:0;border-radius:0}.fithead{font-size:14px}.fittrack{height:8px}.fitcaption{font-size:13px}.compact-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.compact-actions button{border:0;cursor:pointer;font-size:14px;padding:11px 15px}.card .fitnote{font-size:13px}.fitrow{font-size:14px}.scan-health{padding:16px 22px}.scan-health-toggle-button{font-size:15px;line-height:1.5}.scan-health p,.scan-health ul,.coverage-row{font-size:14px}.hub-secondary{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.pdf-queue{margin:0}.archive-dock{padding:20px;background:#fff;border-radius:20px}.archive-dock summary{cursor:pointer;font-weight:850;color:var(--blue)}.archive-dock p{font-size:14px;color:var(--muted);line-height:1.5}.modal .editbox{font-size:15px}.modal .meta{font-size:15px}.modal .postingdates{font-size:14px}.modal .packet-tools{width:100%}.modal .btn{font-size:15px}.card:has(.candidate-morgan) .direct,.card:has(.candidate-morgan) .yesbtn{background:var(--coral);color:white}.footer{line-height:1.5}@media(max-width:650px){.hub-secondary{grid-template-columns:1fr}.result-line{align-items:flex-start}.result-line>div{align-items:flex-end;flex-direction:column;gap:8px}.authbar{font-size:12px;flex-wrap:wrap}.card{padding:20px}.candidate-switch{gap:8px}.scan-health-toggle-button{align-items:flex-start}.scan-health-toggle-button span{flex-shrink:0}}
-</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body><header><div class="eyebrow">FAMILY JOB HUB</div><h1>Let’s find your next role.</h1><div class="sub">A focused shortlist. One next step at a time.</div></header><main class="wrap"><div class="toolbar candidate-switch"><button class="tab active" data-c="Bailey">Bailey</button><button class="tab" data-c="Morgan">Morgan</button><div class="authbar"><span id="who"></span><button id="authBtn" class="authbtn">Sign In</button></div></div><div id="signin" class="signin hidden"><b>Authorized editor sign-in</b><p>Enter one of the approved email addresses. We’ll email you a one-time sign-in link.</p><input id="email" type="email" placeholder="Email address"> <button id="sendCode" class="authbtn">Email Sign-In Link</button><div id="authMsg" class="meta"></div></div><section id="pdfQueue" class="pdf-queue hidden" aria-label="Application PDFs"><div class="pdf-queue-head"><div><div class="pdf-queue-titleline"><span class="pill" id="pdfQueueCandidate" aria-hidden="true"></span><h2 id="pdfQueueTitle">Application PDFs</h2></div><p>Private to approved family sign-ins.</p></div><button id="pdfQueueToggle" type="button" class="btn packet-btn" aria-controls="pdfQueueContent" aria-expanded="false" onclick="togglePdfQueue()">Expand</button></div><div id="pdfQueueContent" hidden><div class="pdf-queue-refresh"><button id="downloadAllPdfs" type="button" class="btn packet-btn pdf-download" onclick="downloadAllReadyPdfs()" hidden disabled>Download all active PDFs</button><button type="button" class="btn packet-btn" onclick="loadPdfQueue()">Refresh</button></div><p id="downloadAllPdfStatus" class="packet-state" role="status" aria-live="polite"></p><div id="pdfQueueBody" aria-live="polite"></div></div></section><section class="summary"><div class="stat"><b id="total">—</b><span id="totalLabel">JOBS TO CONSIDER</span></div><div class="stat"><b id="new">—</b><span>AWAITING DECISION</span><small class="stat-help">Not yet marked Interested or Passed</small></div><div class="stat"><b id="interested">—</b><span>INTERESTED</span></div><div class="stat"><b id="applied">—</b><span>APPLIED</span></div></section><section id="applicationsInfo" class="discovery-age hidden" aria-label="Bailey applications"></section><section id="scanHealth" class="scan-health" aria-label="Search coverage and availability"></section><section id="discoveryAge" class="discovery-age" aria-label="Job discovery dates"></section><nav id="hubTabs" class="toolbar hub-tabs" aria-label="Job lists"></nav><div class="result-line"><span id="resultCount"></span><div><label id="stretchControl"><input type="checkbox" onchange="stretchOnly=this.checked;render()"> Stretch only</label><span id="sortLabel"></span></div></div><div id="archiveMonths" class="toolbar hidden" aria-label="Archive month"></div><div id="grid" class="grid"><div class="empty">Loading live jobs…</div></div><section class="hub-secondary"><div id="pdfDock"></div><details class="archive-dock"><summary>Archived jobs</summary><p>Passed, rejected and closed jobs stay out of your shortlist.</p><button class="tab" onclick="setHubView('Archive')">View archive</button></details></section><div class="footer">Live Supabase data · Authorized editors can securely update application tracking.</div></main><div id="toast" class="toast hidden"></div><div id="modalBack" class="modalback hidden" onclick="if(event.target===this)closeQuick()"><div id="quickModal" class="modal"></div></div><script>
-const SB="https://zhzvibozwiquzuazxktp.supabase.co",KEY="sb_publishable_JvvQzjGpRncE5G3SQU2J-g_jpZHr-RK";const db=supabase.createClient(SB,KEY);let jobs=[],candidate="Bailey",session=null,archiveMonth=null;const e=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]));const l=(u,t,c)=>/^https?:\/\//i.test(String(u||""))?'<a class="btn '+c+'" href="'+e(u)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+t+'</a>':"";
+</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body><header><div class="eyebrow">FAMILY JOB HUB</div><h1>Let’s find your next role.</h1><div class="sub">A focused shortlist. One next step at a time.</div></header><main class="wrap"><div class="toolbar candidate-switch"><button class="tab active" data-c="Bailey">Bailey</button><button class="tab" data-c="Morgan">Morgan</button><div class="authbar"><span id="who"></span><button id="authBtn" class="authbtn" disabled>Restoring sign-in…</button></div></div><p id="authPersistenceNote" class="meta" role="status" hidden></p><div id="signin" class="signin hidden"><b>Family sign-in</b><p>Your sign-in is remembered on this browser until you sign out or clear website data.</p><p>Enter one of the approved email addresses. We’ll email you a one-time sign-in link.</p><input id="email" type="email" placeholder="Email address"> <button id="sendCode" class="authbtn">Email Sign-In Link</button><div id="authMsg" class="meta"></div></div><section id="pdfQueue" class="pdf-queue hidden" aria-label="Application PDFs"><div class="pdf-queue-head"><div><div class="pdf-queue-titleline"><span class="pill" id="pdfQueueCandidate" aria-hidden="true"></span><h2 id="pdfQueueTitle">Application PDFs</h2></div><p>Private to approved family sign-ins.</p></div><button id="pdfQueueToggle" type="button" class="btn packet-btn" aria-controls="pdfQueueContent" aria-expanded="false" onclick="togglePdfQueue()">Expand</button></div><div id="pdfQueueContent" hidden><div class="pdf-queue-refresh"><button id="downloadAllPdfs" type="button" class="btn packet-btn pdf-download" onclick="downloadAllReadyPdfs()" hidden disabled>Download all active PDFs</button><button type="button" class="btn packet-btn" onclick="loadPdfQueue()">Refresh</button></div><p id="downloadAllPdfStatus" class="packet-state" role="status" aria-live="polite"></p><div id="pdfQueueBody" aria-live="polite"></div></div></section><section class="summary"><div class="stat"><b id="total">—</b><span id="totalLabel">JOBS TO CONSIDER</span></div><div class="stat"><b id="new">—</b><span>AWAITING DECISION</span><small class="stat-help">Not yet marked Interested or Passed</small></div><div class="stat"><b id="interested">—</b><span>INTERESTED</span></div><div class="stat"><b id="applied">—</b><span>APPLIED</span></div></section><section id="applicationsInfo" class="discovery-age hidden" aria-label="Bailey applications"></section><section id="scanHealth" class="scan-health" aria-label="Search coverage and availability"></section><section id="discoveryAge" class="discovery-age" aria-label="Job discovery dates"></section><nav id="hubTabs" class="toolbar hub-tabs" aria-label="Job lists"></nav><div class="result-line"><span id="resultCount"></span><div><label id="stretchControl"><input type="checkbox" onchange="stretchOnly=this.checked;render()"> Stretch only</label><span id="sortLabel"></span></div></div><div id="archiveMonths" class="toolbar hidden" aria-label="Archive month"></div><div id="grid" class="grid"><div class="empty">Loading live jobs…</div></div><section class="hub-secondary"><div id="pdfDock"></div><details class="archive-dock"><summary>Archived jobs</summary><p>Passed, rejected and closed jobs stay out of your shortlist.</p><button class="tab" onclick="setHubView('Archive')">View archive</button></details></section><div class="footer">Live Supabase data · Authorized editors can securely update application tracking.</div></main><div id="toast" class="toast hidden"></div><div id="modalBack" class="modalback hidden" onclick="if(event.target===this)closeQuick()"><div id="quickModal" class="modal"></div></div><script>
+const SB="https://zhzvibozwiquzuazxktp.supabase.co",KEY="sb_publishable_JvvQzjGpRncE5G3SQU2J-g_jpZHr-RK";// Keep the same storage key so existing family sign-ins are retained.
+const HUB_AUTH_KEY="sb-zhzvibozwiquzuazxktp-auth-token";
+let authStorageIssue=false;
+let authStorePromise;
+function authStoreDb(){
+ if(!authStorePromise)authStorePromise=new Promise((resolve,reject)=>{
+  const req=indexedDB.open("family-job-hub-auth",1);
+  req.onupgradeneeded=()=>req.result.createObjectStore("sessions");
+  req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+  req.onblocked=()=>reject(Error("Browser storage is blocked"));
+ });return authStorePromise;
+}
+async function authStoreOperation(mode,key,value){
+ const database=await authStoreDb();
+ return new Promise((resolve,reject)=>{
+  const tx=database.transaction("sessions",mode==="get"?"readonly":"readwrite"),store=tx.objectStore("sessions");
+  const req=mode==="get"?store.get(key):mode==="set"?store.put(value,key):store.delete(key);
+  let result=null;req.onsuccess=()=>{result=req.result??null};
+  tx.oncomplete=()=>resolve(result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||Error("Storage interrupted"));
+ });
+}
+const hubAuthStorage={
+ async getItem(key){
+  try{const value=await authStoreOperation("get",key);if(value!==null)return value}catch(_){}
+  try{return localStorage.getItem(key)}catch(_){return null}
+ },
+ async setItem(key,value){
+  let localSaved=false;
+  try{localStorage.setItem(key,value);localSaved=localStorage.getItem(key)===value}catch(_){}
+  // Keep one authoritative copy; use IndexedDB only when localStorage cannot save.
+  if(localSaved){try{await authStoreOperation("remove",key)}catch(_){}authStorageIssue=false;return}
+  try{await authStoreOperation("set",key,value);authStorageIssue=false}
+  catch(_){authStorageIssue=true;showAuthStorageNotice()}
+ },
+ async removeItem(key){
+  try{localStorage.removeItem(key)}catch(_){}
+  try{await authStoreOperation("remove",key)}catch(_){}
+ }
+};
+function showAuthStorageNotice(){
+ const note=document.getElementById("authPersistenceNote");if(!note)return;
+ note.hidden=!authStorageIssue;
+ note.textContent=authStorageIssue?"Safari could not save this sign-in. Use a normal browsing window and allow website data to stay signed in after closing the page.":"";
+}
+const db=supabase.createClient(SB,KEY,{auth:{storage:hubAuthStorage,storageKey:HUB_AUTH_KEY,persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});let jobs=[],candidate="Bailey",session=null,archiveMonth=null;const e=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]));const l=(u,t,c)=>/^https?:\/\//i.test(String(u||""))?'<a class="btn '+c+'" href="'+e(u)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+t+'</a>':"";
 
 // Fit rubric v1: weighted evidence assessment, never a hiring probability.
 const FIT_WEIGHTS=[35,25,15,15,10],FIT_LABELS=['Experience match','Salary','Location / commute','Remote eligibility','Required tools'];
@@ -401,13 +445,36 @@ async function applicationPacket(id,button){
 }
 
 const signin=document.getElementById("signin"),authBtn=document.getElementById("authBtn"),who=document.getElementById("who"),authMsg=document.getElementById("authMsg");
-async function authState(){const {data}=await db.auth.getSession();session=data.session;who.textContent=session?session.user.email:"";authBtn.textContent=session?"Sign Out":"Editor Sign In";render()}
-authBtn.onclick=async()=>{if(session){clearPacketUrls();await db.auth.signOut();session=null;signin.classList.add("hidden");authState()}else signin.classList.toggle("hidden")};
+let authRestorePromise=null;
+function paintAuth(){
+ who.textContent=session?session.user.email:"";
+ authBtn.textContent=session?"Sign Out":"Sign In";authBtn.disabled=false;
+ if(session)signin.classList.add("hidden");showAuthStorageNotice();render();
+}
+async function authState(){
+ if(authRestorePromise)return authRestorePromise;
+ authRestorePromise=(async()=>{
+  try{const {data,error}=await db.auth.getSession();
+   if(error){authMsg.textContent="Couldn’t restore sign-in yet. Check your connection and try again.";return}
+   session=data.session;
+  }catch(_){authMsg.textContent="Couldn’t restore sign-in yet. Check your connection and try again."}
+  finally{paintAuth()}
+ })();try{await authRestorePromise}finally{authRestorePromise=null}
+}
+authBtn.onclick=async()=>{
+ if(session){authBtn.disabled=true;const {error}=await db.auth.signOut();
+  if(error){authBtn.disabled=false;authMsg.textContent="Couldn’t sign out. Please try again.";signin.classList.remove("hidden");return}
+  clearPacketUrls();session=null;signin.classList.add("hidden");paintAuth();
+ }else{await authState();if(!session)signin.classList.toggle("hidden")}
+};
+window.addEventListener("pageshow",()=>{authState()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)authState()});
 sendCode.onclick=async()=>{authMsg.textContent="Sending…";const {error}=await db.auth.signInWithOtp({email:email.value.trim(),options:{shouldCreateUser:true,emailRedirectTo:"https://2vtg4d22sr-boop.github.io/get-the-kids-a-job/"}});authMsg.textContent=error?error.message:"Sign-in link sent — check your email."};
-db.auth.onAuthStateChange((_e,s)=>{if(session?.user.id!==s?.user.id){clearPacketUrls();closeQuick();quickModal.innerHTML="";}session=s;who.textContent=s?s.user.email:"";authBtn.textContent=s?"Sign Out":"Editor Sign In";render()});authState();
+db.auth.onAuthStateChange((_e,s)=>{if(session?.user.id!==s?.user.id){clearPacketUrls();closeQuick();quickModal.innerHTML="";}session=s;paintAuth()});authState();
 document.getElementById("pdfDock").append(document.getElementById("pdfQueue"));
 loadScanIntegrity();
 document.querySelectorAll(".candidate-switch .tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");candidate=b.dataset.c;hubView="Find Jobs";availabilityFilter="all";stretchOnly=false;const stretch=document.querySelector("#stretchControl input");if(stretch)stretch.checked=false;render()});load();
 </script></body></html>
+
 
 
