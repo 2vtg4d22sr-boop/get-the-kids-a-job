@@ -140,3 +140,22 @@ Customer/account service titles:
 
 Keep SEARCH_COVERAGE labels "Marketing execution" and "Customer operations" unchanged for the integrity validator, but include these titles in their queries and evidence. Check exact titles and close variants against the posting's duties. Assistant Account Executive may be an entry-level agency client-service role; do not reject it solely because "Executive" appears in the title. Conversely, Account Coordinator or Client Experience titles do not establish that a role is non-sales. Prioritize agency/client account service, deliverable tracking, campaign execution, retailer/partner materials, schedules, orders and cross-team support. Exclude pure sales, cold calling, commission-driven roles, quota-carrying business development, product demonstrations and retail floor roles. Corporate/agency retail, shopper, trade, channel, brand activation and wholesale marketing execution are eligible when the actual requirements fit.
 Retain Bailey's approved full-time, $62K guaranteed-base floor ($65K preferred), Westminster/Broomfield commute and Colorado-eligible remote filters. Salary remains a filter, not a fit weighting. Review mandatory specialized marketing/CPG/channel tools and years honestly; his experience implementing company plans in-store is transferable execution evidence, not professional campaign strategy, corporate campaign coordination or specialized shopper/trade marketing experience. Do not add jobs just because their titles match. Morgan's search is unchanged.
+
+
+## 13. Bailey local employer watchlist — December 29, 2026
+At every requested Bailey scan, attempt the careers inventories of these employers and log each result, inaccessible source and follow-up under Employer coverage. This is a standing manual scan checklist, not a newly scheduled background task. Headquarters proximity does not establish the actual job location or qualifications. Prioritize operations, inventory/purchasing, project/program support, account/client service, corporate administration and marketing execution. Keep the $62K guaranteed base floor, stable full-time requirement and actual attendance/commute rules. Do not assume technical, clinical, clearance, construction or certified agile qualifications. Distinguish Scrum Alliance internal employment from third-party Career Center postings.
+
+- Coalfire: https://careers.coalfire.com/
+- Loenbro: https://loenbro.com/careers/
+- Scrum Alliance internal: https://www.scrumalliance.org/about/we-are-scrum-alliance and https://careers.smartrecruiters.com/scrumalliance; third-party board: https://scrumalliance.careerwebsite.com/
+- Trimble: https://trimblecareers.trimble.com/
+- Choice Digital: https://choicedigital.com/why-choice-digital/careers
+- Dexterra Group: https://dexterra.com/en-us/careers/
+- BAE Systems Colorado: https://jobs.baesystems.com/global/en/colorado
+- Lumen Technologies: https://jobs.lumen.com/global/en/
+- Conga: https://conga.com/careers
+- Viega Broomfield: https://careers.viega.com/us/en/broomfield-jobs
+- Kaiser Permanente Colorado: https://www.kaiserpermanentejobs.org/location/colorado-jobs/641/6252001-5417618/3 and Westminster: https://www.kaiserpermanentejobs.org/location/westminster-jobs/641/6252001-5417618-5411363-5443910/4
+- UCHealth: https://careers.uchealth.org/en/
+
+Do not call a landing-page-only fetch a completed inventory review. If listings cannot be read, use an alternate exact source and report the remaining coverage gap.
