@@ -118,3 +118,25 @@ Pop-outs keep concise header, salary/location, freshness, expandable fit and tra
 ## 11. Top scan bar — pending links and PDF access
 Approved December 28, 2026: place a read-only "Links for the next scan" section within collapsed Search Coverage. Display pending job_hub_found_links for both candidates, each with candidate, submitted URL and saved date; refresh after a successful submission and on family sign-in. Never expose private queued links to signed-out visitors or weaken RLS to show them publicly. Show empty/loading/error states plainly. Saving or viewing a link does not execute a scan; the family asks in this chat. Pending submissions are evaluated before every regular scan as already required.
 Application PDFs are accessed through a button next to the Latest scan summary in the top bar, showing ready/queued counts for the selected candidate. It toggles the existing private PDF panel immediately below that bar. Default collapsed, preserve current request/download/refresh functions and candidate permissions. Remove the duplicate bottom PDF card; do not create a second queue or reset requests.
+
+## 12. Bailey title expansion — retail/channel marketing and agency account service
+The family approved these explicit title queries in addition to existing Bailey search families. Include them in fresh discovery and rotate them through both discovery passes; log actual attempted queries and gaps rather than assuming a broad search covered every title.
+Marketing execution titles:
+- Retail Marketing Coordinator
+- Shopper Marketing Coordinator
+- Trade Marketing Coordinator
+- Channel Marketing Coordinator
+- Brand Activation Coordinator
+- Retail Marketing Specialist
+- Wholesale Marketing Coordinator
+
+Customer/account service titles:
+- Account Coordinator
+- Assistant Account Executive
+- Client Services Coordinator
+- Account Services Associate
+- Client Experience Coordinator
+- Marketing Account Coordinator
+
+Keep SEARCH_COVERAGE labels "Marketing execution" and "Customer operations" unchanged for the integrity validator, but include these titles in their queries and evidence. Check exact titles and close variants against the posting's duties. Assistant Account Executive may be an entry-level agency client-service role; do not reject it solely because "Executive" appears in the title. Conversely, Account Coordinator or Client Experience titles do not establish that a role is non-sales. Prioritize agency/client account service, deliverable tracking, campaign execution, retailer/partner materials, schedules, orders and cross-team support. Exclude pure sales, cold calling, commission-driven roles, quota-carrying business development, product demonstrations and retail floor roles. Corporate/agency retail, shopper, trade, channel, brand activation and wholesale marketing execution are eligible when the actual requirements fit.
+Retain Bailey's approved full-time, $62K guaranteed-base floor ($65K preferred), Westminster/Broomfield commute and Colorado-eligible remote filters. Salary remains a filter, not a fit weighting. Review mandatory specialized marketing/CPG/channel tools and years honestly; his experience implementing company plans in-store is transferable execution evidence, not professional campaign strategy, corporate campaign coordination or specialized shopper/trade marketing experience. Do not add jobs just because their titles match. Morgan's search is unchanged.
