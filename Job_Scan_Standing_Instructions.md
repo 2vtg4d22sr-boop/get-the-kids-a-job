@@ -159,3 +159,12 @@ At every requested Bailey scan, attempt the careers inventories of these employe
 - UCHealth: https://careers.uchealth.org/en/
 
 Do not call a landing-page-only fetch a completed inventory review. If listings cannot be read, use an alternate exact source and report the remaining coverage gap.
+
+
+
+## 14. Bailey compensation and tile display — December 29, 2026
+This approval supersedes every earlier $62K/$65K compensation floor or preferred-pay rule above. Bailey will consider offers ABOVE $55,000 guaranteed annual base when there is credible advancement potential. Search ranges that include that level are eligible for evaluation. Assess the actual entry requirements and development path, including training, promotability and transferable experience. Do not assume advancement is promised when it is not described. Stable full-time and the existing geographic and non-sales requirements remain in effect. Bonus or OTE does not establish guaranteed base.
+
+Show factual advertised salary/rate and base-versus-bonus information on tiles. Do not append directives such as only pursue an offer of at least $62,000, must confirm a minimum offer, below our salary floor or PAY HOLD. Do not replace these with $55K notices. Preserve real source pay conflicts as factual differences, and unknown pay as unknown. Do not publish private family support circumstances. Salary remains 0% of fit weighting and must not impose score caps or qualification gates. Old archived decisions are history, not current exclusions: revisit otherwise suitable, still-current roles previously excluded only for the old floor on the next scan, without reviving closed jobs.
+
+Remove the Stretch-only checkbox/filter from the Hub. Keep experience-fit badges and existing jobs visible in their normal lists, sorted by fit, with family-selected list placement preserved.
