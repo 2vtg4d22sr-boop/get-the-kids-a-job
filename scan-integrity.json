@@ -1238,6 +1238,1258 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-12-29-full-manual",
+      "date": "2026-12-29",
+      "status": "partial",
+      "note": "Fresh discovery and a second pass for both candidates, 80 recorded searches, 37 existing listings attempted. Added two Bailey conditional leads and one Morgan part-time conditional lead. All 12 new Bailey employer portals attempted and added to the standing checklist. Major ATS and publishing-board gaps remain; 23 existing listings were not reverified. Saved Ballpark Village link held for full posting/pay clarification. No exhaustive-coverage claim.",
+      "candidates": {
+        "Bailey": {
+          "new_assessed": 21,
+          "independent_additions": 2,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 2,
+          "rechecked": 17,
+          "verified": 6,
+          "unverified": 11,
+          "closed": 0,
+          "second_pass": true,
+          "query_count": 49,
+          "distinct_openings_seen": 21,
+          "coverage": [
+            {
+              "family": "Operations and business support",
+              "status": "partial",
+              "queries": [
+                "Broomfield Westminster \"operations coordinator\" \"$65,000\"",
+                "\"Artifact Uprising\" \"Operations Specialist\" Denver job",
+                "\"Halter\" \"People Operations Coordinator\" Denver",
+                "\"United Site Services\" \"Lead Operations Coordinator\" Denver 24208"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd",
+                  "status": "success",
+                  "evidence": "Exact CU Boulder description readable, pay and deadline checked."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/procurement-and-inventory-agent-university-of-colorado-boulder-JV_IC1148112_KO0%2C31_KE32%2C62.htm?jl=1010354001107",
+                  "status": "partial",
+                  "evidence": "Indexed alternate discovery; no successful exact full-page verification."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178",
+                  "status": "partial",
+                  "evidence": "Part-time title screened; not a fully checked inventory."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009",
+                  "status": "success",
+                  "evidence": "Exact FORTÉ opening readable; other employers remain inaccessible."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/classspecs/1751881",
+                  "status": "partial",
+                  "evidence": "Search returned class specifications, not proof of a current vacancy."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "CU Boulder employer ATS inaccessible; exact Indeed fallback supports conditional addition."
+                }
+              ],
+              "evidence": "Role-specific discovery plus exact lead screening and rechecks recorded. Salary and unsupported required experience kept separate from transferable background.",
+              "gap": "Several employer inventories and ATS descriptions could not be read. Listings identified from search alone were held."
+            },
+            {
+              "family": "Projects and programs",
+              "status": "partial",
+              "queries": [
+                "Denver \"project coordinator\" \"training\" \"$60,000\" \"$70,000\"",
+                "Denver \"event operations coordinator\" \"$65,000\"",
+                "\"Canine Rehabilitation Institute\" \"On-Site Operations\" coordinator",
+                "\"Coalfire\" \"Project Coordinator\" Colorado careers",
+                "\"Coalfire\" \"Project Coordinator\" jobs Colorado"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd",
+                  "status": "success",
+                  "evidence": "Exact CU Boulder description readable, pay and deadline checked."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/procurement-and-inventory-agent-university-of-colorado-boulder-JV_IC1148112_KO0%2C31_KE32%2C62.htm?jl=1010354001107",
+                  "status": "partial",
+                  "evidence": "Indexed alternate discovery; no successful exact full-page verification."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178",
+                  "status": "partial",
+                  "evidence": "Part-time title screened; not a fully checked inventory."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009",
+                  "status": "success",
+                  "evidence": "Exact FORTÉ opening readable; other employers remain inaccessible."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/classspecs/1751881",
+                  "status": "partial",
+                  "evidence": "Search returned class specifications, not proof of a current vacancy."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "CU Boulder employer ATS inaccessible; exact Indeed fallback supports conditional addition."
+                }
+              ],
+              "evidence": "Role-specific discovery plus exact lead screening and rechecks recorded. Salary and unsupported required experience kept separate from transferable background.",
+              "gap": "Several employer inventories and ATS descriptions could not be read. Listings identified from search alone were held."
+            },
+            {
+              "family": "Inventory and purchasing",
+              "status": "partial",
+              "queries": [
+                "Boulder Louisville \"order management\" coordinator jobs salary",
+                "\"Halter\" \"Logistics Specialist\" Denver linkedin",
+                "\"Halter\" \"Logistics Specialist\" \"Denver\" jobs",
+                "\"BAE\" \"Material Planner I\" \"134000\" qualifications salary",
+                "\"Material Planner I\" \"134000BR\" requirements"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd",
+                  "status": "success",
+                  "evidence": "Exact CU Boulder description readable, pay and deadline checked."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/procurement-and-inventory-agent-university-of-colorado-boulder-JV_IC1148112_KO0%2C31_KE32%2C62.htm?jl=1010354001107",
+                  "status": "partial",
+                  "evidence": "Indexed alternate discovery; no successful exact full-page verification."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178",
+                  "status": "partial",
+                  "evidence": "Part-time title screened; not a fully checked inventory."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009",
+                  "status": "success",
+                  "evidence": "Exact FORTÉ opening readable; other employers remain inaccessible."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/classspecs/1751881",
+                  "status": "partial",
+                  "evidence": "Search returned class specifications, not proof of a current vacancy."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "CU Boulder employer ATS inaccessible; exact Indeed fallback supports conditional addition."
+                }
+              ],
+              "evidence": "Role-specific discovery plus exact lead screening and rechecks recorded. Salary and unsupported required experience kept separate from transferable background.",
+              "gap": "Several employer inventories and ATS descriptions could not be read. Listings identified from search alone were held."
+            },
+            {
+              "family": "Customer operations",
+              "status": "partial",
+              "queries": [
+                "Denver \"Account Coordinator\" agency \"$60,000\" OR \"$65,000\"",
+                "Denver \"Assistant Account Executive\" agency salary",
+                "Denver \"Client Services Coordinator\" OR \"Account Services Associate\" salary",
+                "Denver \"Client Experience Coordinator\" OR \"Marketing Account Coordinator\" salary",
+                "Denver \"service coordinator\" \"scheduling\" \"$62,000\"",
+                "Denver advertising agency \"Account Coordinator\" \"entry level\"",
+                "Denver \"Assistant Account Executive\" \"salary\" agency -salaries",
+                "\"CarePoint\" \"Onboarding Coordinator\" \"$65,000\"",
+                "\"Account Coordinator\" \"Special Situations\" \"65,000\" Baldwin",
+                "\"Assistant Account Executive\" \"Denver\" agency job -salary.com -glassdoor.com/Salaries -indeed.com/career",
+                "\"Onboarding Coordinator\" \"CarePoint\" \"Qualifications\""
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd",
+                  "status": "success",
+                  "evidence": "Exact CU Boulder description readable, pay and deadline checked."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/procurement-and-inventory-agent-university-of-colorado-boulder-JV_IC1148112_KO0%2C31_KE32%2C62.htm?jl=1010354001107",
+                  "status": "partial",
+                  "evidence": "Indexed alternate discovery; no successful exact full-page verification."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178",
+                  "status": "partial",
+                  "evidence": "Part-time title screened; not a fully checked inventory."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009",
+                  "status": "success",
+                  "evidence": "Exact FORTÉ opening readable; other employers remain inaccessible."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/classspecs/1751881",
+                  "status": "partial",
+                  "evidence": "Search returned class specifications, not proof of a current vacancy."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "CU Boulder employer ATS inaccessible; exact Indeed fallback supports conditional addition."
+                }
+              ],
+              "evidence": "Role-specific discovery plus exact lead screening and rechecks recorded. Salary and unsupported required experience kept separate from transferable background.",
+              "gap": "Several employer inventories and ATS descriptions could not be read. Listings identified from search alone were held."
+            },
+            {
+              "family": "Marketing execution",
+              "status": "partial",
+              "queries": [
+                "Denver \"Retail Marketing Coordinator\" \"salary\"",
+                "Denver \"Shopper Marketing Coordinator\" OR \"Trade Marketing Coordinator\"",
+                "Denver \"Channel Marketing Coordinator\" OR \"Wholesale Marketing Coordinator\"",
+                "Denver \"Brand Activation Coordinator\" OR \"Retail Marketing Specialist\" salary",
+                "\"Account Solutions Coordinator\" \"AdAction\" salary"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd",
+                  "status": "success",
+                  "evidence": "Exact CU Boulder description readable, pay and deadline checked."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/procurement-and-inventory-agent-university-of-colorado-boulder-JV_IC1148112_KO0%2C31_KE32%2C62.htm?jl=1010354001107",
+                  "status": "partial",
+                  "evidence": "Indexed alternate discovery; no successful exact full-page verification."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178",
+                  "status": "partial",
+                  "evidence": "Part-time title screened; not a fully checked inventory."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009",
+                  "status": "success",
+                  "evidence": "Exact FORTÉ opening readable; other employers remain inaccessible."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/classspecs/1751881",
+                  "status": "partial",
+                  "evidence": "Search returned class specifications, not proof of a current vacancy."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "CU Boulder employer ATS inaccessible; exact Indeed fallback supports conditional addition."
+                }
+              ],
+              "evidence": "Role-specific discovery plus exact lead screening and rechecks recorded. Salary and unsupported required experience kept separate from transferable background.",
+              "gap": "Several employer inventories and ATS descriptions could not be read. Listings identified from search alone were held."
+            },
+            {
+              "family": "Employer coverage",
+              "status": "partial",
+              "queries": [
+                "Broomfield Westminster \"business operations\" \"coordinator\" university jobs",
+                "site.colorado.edu jobs coordinator operations inventory salary",
+                "site.governmentjobs.com Westminster Broomfield administrative coordinator salary",
+                "site.careers.coalfire.com OR site.jobs.lever.co/coalfire \"coordinator\" OR \"operations\" Colorado",
+                "Loenbro Westminster \"coordinator\" OR \"administrator\" jobs salary",
+                "Scrum Alliance \"careers\" \"coordinator\" OR \"associate\" jobs",
+                "Trimble Westminster \"coordinator\" OR \"operations\" OR \"marketing\" careers entry",
+                "Choice Digital Broomfield \"careers\" \"operations\" OR \"associate\"",
+                "Dexterra Colorado \"coordinator\" OR \"manager\" facilities jobs salary",
+                "BAE Systems Broomfield Westminster \"administrative\" OR \"coordinator\" OR \"material\" jobs",
+                "Lumen Colorado \"coordinator\" OR \"business operations\" jobs",
+                "Conga Broomfield \"coordinator\" OR \"associate\" operations careers",
+                "Viega Broomfield \"coordinator\" OR \"marketing\" OR \"customer service\" jobs",
+                "Kaiser Permanente Colorado \"administrative\" \"coordinator\" job salary",
+                "UCHealth Broomfield Longmont \"coordinator\" \"non clinical\" jobs salary",
+                "\"Trimble\" \"Office Administrator\" \"R57261\" salary",
+                "\"Scrum Alliance\" careers jobs internal openings",
+                "\"Lumen\" \"coordinator\" Colorado jobs careers",
+                "\"Conga\" \"coordinator\" jobs Broomfield"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd",
+                  "status": "success",
+                  "evidence": "Exact CU Boulder description readable, pay and deadline checked."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/procurement-and-inventory-agent-university-of-colorado-boulder-JV_IC1148112_KO0%2C31_KE32%2C62.htm?jl=1010354001107",
+                  "status": "partial",
+                  "evidence": "Indexed alternate discovery; no successful exact full-page verification."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178",
+                  "status": "partial",
+                  "evidence": "Part-time title screened; not a fully checked inventory."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://job-boards.greenhouse.io/forte-us/jobs/4558938009",
+                  "status": "success",
+                  "evidence": "Exact FORTÉ opening readable; other employers remain inaccessible."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://www.governmentjobs.com/careers/westminsterco/classspecs/1751881",
+                  "status": "partial",
+                  "evidence": "Search returned class specifications, not proof of a current vacancy."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "CU Boulder employer ATS inaccessible; exact Indeed fallback supports conditional addition."
+                },
+                {
+                  "name": "Coalfire",
+                  "url": "https://careers.coalfire.com/",
+                  "status": "partial",
+                  "evidence": "Careers landing page readable; openings inventory not exposed. Indexed project-manager result is not a cleared coordinator opening."
+                },
+                {
+                  "name": "Loenbro",
+                  "url": "https://loenbro.com/careers/",
+                  "status": "partial",
+                  "evidence": "Bilingual onboarding full description checked: below pay floor and Spanish required. Other embedded openings not fully exposed."
+                },
+                {
+                  "name": "Scrum Alliance",
+                  "url": "https://www.scrumalliance.org/about/we-are-scrum-alliance",
+                  "status": "partial",
+                  "evidence": "Internal About page indexed as no openings, while SmartRecruiters count differs. Full inventory unresolved; third-party board inaccessible."
+                },
+                {
+                  "name": "Trimble",
+                  "url": "https://trimblecareers.trimble.com/",
+                  "status": "partial",
+                  "evidence": "Office Administrator, Field Marketing Coordinator and Sales Operations Analyst found; exact pages blank/inaccessible. Qualifications/currentness unresolved."
+                },
+                {
+                  "name": "Choice Digital",
+                  "url": "https://choicedigital.com/why-choice-digital/careers",
+                  "status": "partial",
+                  "evidence": "Exact Associate Account Manager listing expired on Indeed; career landing page readable but full current inventory not exposed."
+                },
+                {
+                  "name": "Dexterra Group",
+                  "url": "https://dexterra.com/en-us/careers/",
+                  "status": "partial",
+                  "evidence": "Careers landing readable; search surfaced senior facilities leadership, no fully evaluated eligible local opening."
+                },
+                {
+                  "name": "BAE Systems",
+                  "url": "https://jobs.baesystems.com/global/en/colorado",
+                  "status": "partial",
+                  "evidence": "Material Planner I expired on Indeed; Administrative Assistant exact page inaccessible. No claim that all BAE inventory is exhausted."
+                },
+                {
+                  "name": "Lumen Technologies",
+                  "url": "https://jobs.lumen.com/global/en/",
+                  "status": "partial",
+                  "evidence": "Careers page readable; old logistics role below Colorado pay floor and expired redirect. Other inventory incomplete."
+                },
+                {
+                  "name": "Conga",
+                  "url": "https://conga.com/careers",
+                  "status": "partial",
+                  "evidence": "Careers landing readable; no exact candidate-qualified opening verified through targeted search."
+                },
+                {
+                  "name": "Viega",
+                  "url": "https://careers.viega.com/us/en/broomfield-jobs",
+                  "status": "partial",
+                  "evidence": "Broomfield page and exact Customer Support Specialist template unreadable; student internship does not fit stable full-time requirement."
+                },
+                {
+                  "name": "Kaiser Permanente",
+                  "url": "https://www.kaiserpermanentejobs.org/location/colorado-jobs/641/6252001-5417618/3",
+                  "status": "partial",
+                  "evidence": "Westminster index attempted; no exact eligible nonclinical role fully evaluated. Colorado inventory not exhausted."
+                },
+                {
+                  "name": "UCHealth",
+                  "url": "https://careers.uchealth.org/en/",
+                  "status": "partial",
+                  "evidence": "Careers portal attempted; no exact eligible north-metro nonclinical opening fully verified."
+                }
+              ],
+              "evidence": "Role-specific discovery plus exact lead screening and rechecks recorded. Salary and unsupported required experience kept separate from transferable background.",
+              "gap": "Several employer inventories and ATS descriptions could not be read. Listings identified from search alone were held."
+            }
+          ],
+          "assessments": [
+            {
+              "company": "The Baldwin Group / CAC",
+              "title": "Account Coordinator, Special Situations – CAC",
+              "outcome": "conditional",
+              "reason": "Confirm a guaranteed base offer of at least $62K, exact office and commute, Microsoft Office proficiency and willingness/ability to obtain the insurance license. Top of range is not an expected offer.",
+              "source": "https://builtin.com/job/account-coordinator-special-situations-cac/11577823"
+            },
+            {
+              "company": "University of Colorado Boulder",
+              "title": "Procurement and Inventory Agent",
+              "outcome": "conditional",
+              "reason": "Confirm degree substitution, Microsoft Office proficiency, readiness for healthcare-specific controls and a base offer of at least $62K. Salary ceiling is only $64K. Verify peak commute to the actual health center.",
+              "source": "https://www.indeed.com/viewjob?jk=750108ebab70d5dd"
+            },
+            {
+              "company": "Ibotta",
+              "title": "Account Coordinator",
+              "outcome": "hold",
+              "reason": "Entry-level customer/campaign support and Denver hybrid are relevant, but $52K–$63K is total compensation, not guaranteed base. A $62K base is unconfirmed.",
+              "source": "https://www.builtincolorado.com/job/account-coordinator/12448217"
+            },
+            {
+              "company": "AdAction",
+              "title": "Account Solutions Coordinator",
+              "outcome": "hold",
+              "reason": "CO-eligible remote, $50K–$65K, degree route. Mandatory hands-on AI use needs a concrete example; not documented. Base offer also must clear $62K.",
+              "source": "https://www.builtincolorado.com/job/account-solutions-coordinator/13004782"
+            },
+            {
+              "company": "Screen Pilot",
+              "title": "Account Coordinator",
+              "outcome": "excluded",
+              "reason": "Published $55K–$60K is below $62K guaranteed base floor.",
+              "source": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201"
+            },
+            {
+              "company": "rygr",
+              "title": "Account Coordinator",
+              "outcome": "excluded",
+              "reason": "Exact board reports removed December16. Published $50K–$55K also falls below the floor.",
+              "source": "https://www.builtincolorado.com/job/account-coordinator/12491618"
+            },
+            {
+              "company": "Newberry Brothers",
+              "title": "Client Experience Coordinator / Administrative Associate",
+              "outcome": "excluded",
+              "reason": "Published $22–$24/hour is below the $62K full-time base floor.",
+              "source": "https://www.indeed.com/viewjob?jk=02f0ea994ef1ee34"
+            },
+            {
+              "company": "Mammut",
+              "title": "Trade Marketing Coordinator (50%)",
+              "outcome": "excluded",
+              "reason": "50% part-time arrangement does not meet the stable full-time requirement.",
+              "source": "https://www.linkedin.com/jobs/view/trade-marketing-coordinator-all-50%25-at-mammut-sports-group-ag-4450819178"
+            },
+            {
+              "company": "CarePoint",
+              "title": "Onboarding Coordinator",
+              "outcome": "hold",
+              "reason": "Promising $65K–$70K range, but indexed description calls for healthcare project coordination. Exact employer description and qualification alternatives need confirmation.",
+              "source": "https://www.jobleads.com/us/job/corporate-onboarding-project-coordinator-hybrid-in-denver--colorado--eb65b30e5d6dbab8cc390762025e350d3"
+            },
+            {
+              "company": "IQ Clarity",
+              "title": "Client Experience Coordinator",
+              "outcome": "hold",
+              "reason": "Indexed remote/local-meeting role needs full current description, pay and staffing-specific requirements checked.",
+              "source": "https://www.linkedin.com/jobs/view/client-experience-coordinator-at-iq-clarity-llc-4446417456"
+            },
+            {
+              "company": "Loenbro",
+              "title": "Bilingual Onboarding Coordinator",
+              "outcome": "excluded",
+              "reason": "$26–$28/hour falls below floor. English/Spanish fluency is mandatory and not established.",
+              "source": "https://www.indeed.com/viewjob?jk=46fe62fd09c26f02"
+            },
+            {
+              "company": "BAE Systems",
+              "title": "Material Planner I (134000BR)",
+              "outcome": "hold",
+              "reason": "Indeed says expired; employer ATS is unreadable/template. Do not infer a live opening from indexed snippets. Related degree, Office/MS Project, clearance eligibility and base offer need review if reopened.",
+              "source": "https://www.indeed.com/viewjob?jk=6025dd0e09df04c7"
+            },
+            {
+              "company": "BAE Systems",
+              "title": "Administrative Assistant III (133504BR)",
+              "outcome": "hold",
+              "reason": "Exact employer page inaccessible. Full qualifications, salary and current availability unconfirmed.",
+              "source": "https://jobs.baesystems.com/global/en/job/133504BR"
+            },
+            {
+              "company": "Trimble",
+              "title": "Field Marketing Coordinator (R58603)",
+              "outcome": "hold",
+              "reason": "Employer ATS blank. Indexed posting requests technology/construction field marketing and lists Dec29 deadline. Full requirements and a $62K base offer need confirmation.",
+              "source": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Field-Marketing-Coordinator_R58603"
+            },
+            {
+              "company": "Trimble",
+              "title": "Office Administrator / Workplace Specialist (R57261)",
+              "outcome": "hold",
+              "reason": "Indexed $32.02–$40/hour is promising. Requires corporate/tech workplace experience; exact ATS blank. Do not claim that background or current availability.",
+              "source": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/us---co-westminster/facilities-coordinator_r57261-1"
+            },
+            {
+              "company": "Trimble",
+              "title": "Sales Operations Analyst (R58619)",
+              "outcome": "hold",
+              "reason": "Exact employer page inaccessible. Quoting/CRM responsibilities indexed, but full experience/tools/pay/currentness not verified.",
+              "source": "https://trimblecareers.trimble.com/sales-operations-analyst/job/R58619"
+            },
+            {
+              "company": "Choice Digital",
+              "title": "Associate Account Manager",
+              "outcome": "excluded",
+              "reason": "Individual Indeed listing explicitly expired. Relevant client service and $60K–$75K range do not justify adding a stale opening.",
+              "source": "https://www.indeed.com/viewjob?jk=b03cf03bf3dd8647"
+            },
+            {
+              "company": "Viega",
+              "title": "Customer Support Specialist (17714)",
+              "outcome": "hold",
+              "reason": "Employer page returned a template. Full pay, schedule and support volume need checking to avoid a call-center mismatch.",
+              "source": "https://careers.viega.com/de/de/job/VPRVGIUS17714EXTERNALDEDE/Customer-Support-Specialist"
+            },
+            {
+              "company": "Viega",
+              "title": "Channel Marketing Intern – Summer 2027 (18088)",
+              "outcome": "excluded",
+              "reason": "Temporary summer internship requires current degree enrollment; does not meet stable full-time search.",
+              "source": "https://careers.viega.com/us/en/job/18088"
+            },
+            {
+              "company": "Lumen",
+              "title": "Critical Spares Logistics Coordinator (342413)",
+              "outcome": "excluded",
+              "reason": "Indexed Colorado base range tops at $57,299, below $62K. Exact LinkedIn also redirects as expired.",
+              "source": "https://www.linkedin.com/jobs/view/critical-spares-logistics-coordinator-at-lumen-technologies-4437861116"
+            },
+            {
+              "company": "Scrum Alliance",
+              "title": "Product Operations Specialist",
+              "outcome": "hold",
+              "reason": "PDF description is indexed but internal About page says no open positions and job inventory was not fully readable. LMS expertise and current requisition need confirmation.",
+              "source": "https://www.scrumalliance.org/docs/default-source/default-document-library/product-operations-specialist.pdf"
+            }
+          ]
+        },
+        "Morgan": {
+          "new_assessed": 9,
+          "independent_additions": 1,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 1,
+          "rechecked": 20,
+          "verified": 8,
+          "unverified": 12,
+          "closed": 0,
+          "second_pass": true,
+          "query_count": 31,
+          "distinct_openings_seen": 9,
+          "coverage": [
+            {
+              "family": "Communications and editorial",
+              "status": "partial",
+              "queries": [
+                "St Louis \"editorial assistant\" OR \"communications coordinator\" jobs salary",
+                "\"Elsevier\" \"Digital Content Specialist\" \"R119208\""
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "success",
+                  "evidence": "Exact City OVP communications posting readable."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "unavailable",
+                  "evidence": "Saved family link inaccessible; held, not added."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/marketing-creative-coordinator-at-build-a-bear-workshop-4491516540",
+                  "status": "success",
+                  "evidence": "Exact Build-A-Bear description readable."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/careers",
+                  "status": "unavailable",
+                  "evidence": "Career page inaccessible; independent production-title search attempted."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.schooljobs.com/careers/siue/jobs/newprint/5568398",
+                  "status": "success",
+                  "evidence": "Official new social role deadline passed December18. Another communications role closed December11."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-West-Campus-Clayton-Missouri/Marketing-Coordinator--ACE---University-Advancement_JR96673",
+                  "status": "unavailable",
+                  "evidence": "Exact ATS and alternate board not readable; October successful date retained."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/careers/job/SLU-Saint-Louis-MO/Digital-Content-Specialist--Enrollment-_2026-10212",
+                  "status": "unavailable",
+                  "evidence": "Exact Workday and Indeed fallback unreadable."
+                },
+                {
+                  "name": "UMSL",
+                  "url": "https://www.linkedin.com/jobs/view/communications-coordinator-dean-s-assistant-at-university-of-missouri-saint-louis-4492222298",
+                  "status": "partial",
+                  "evidence": "Exact page unreadable; old alternate is not current verification."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://careers.stlcc.edu/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career index inaccessible; targeted university search attempted."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://jobsearch.createyourowncareer.com/PRH_US/go/PRH_US_Publishing_and_Corporate/9793801/?locale=en_US",
+                  "status": "partial",
+                  "evidence": "Publishing/corporate index readable; listed remote associate editor needs three-plus years. This index is not the entire publishing market."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career portal and alternate iCIMS search inaccessible."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://jobs.dayforcehcm.com/en-US/simonschustr/CANDIDATEPORTAL/jobs/7651",
+                  "status": "unavailable",
+                  "evidence": "Exact production-editor page returned a blank template."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://jobs.gem.com/hachette-book-group/am9icG9zdDqDrHLJA0rr23RsK4-W1-xt",
+                  "status": "partial",
+                  "evidence": "Careers landing accessible but exact Gem and Muse advertising-assistant pages unreadable."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers/",
+                  "status": "partial",
+                  "evidence": "Career landing accessible. Remote contractor result on board was removed in October."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Page readable but returned old snapshot; not a verified current inventory."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobboard.html",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://jobzone.publishersweekly.com/",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/search-jobs",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Cotton Cuts",
+                  "url": "https://www.cottoncuts.com/pages/careers",
+                  "status": "success",
+                  "evidence": "Exact employer part-time content description readable, including full local HTML. Pay and attendance frequency remain conditions."
+                }
+              ],
+              "evidence": "Local creative/editorial discovery, part-time/remote review and exact employer checks recorded. Stale results and passed deadlines excluded.",
+              "gap": "Major publishing boards and several university ATS pages unavailable. Illinois eligibility, pay and attendance remain explicit conditions where unresolved."
+            },
+            {
+              "family": "Social and digital content",
+              "status": "partial",
+              "queries": [
+                "St Louis Edwardsville \"social media\" \"coordinator\" entry level jobs",
+                "St Louis \"CSCM\" \"Marketing\" \"Coordinator\" jobs",
+                "\"Cotton Cuts\" \"Digital Marketing Associate\" jobs",
+                "\"CSCM\" \"Part-Time Marketing\" coordinator"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "success",
+                  "evidence": "Exact City OVP communications posting readable."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "unavailable",
+                  "evidence": "Saved family link inaccessible; held, not added."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/marketing-creative-coordinator-at-build-a-bear-workshop-4491516540",
+                  "status": "success",
+                  "evidence": "Exact Build-A-Bear description readable."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/careers",
+                  "status": "unavailable",
+                  "evidence": "Career page inaccessible; independent production-title search attempted."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.schooljobs.com/careers/siue/jobs/newprint/5568398",
+                  "status": "success",
+                  "evidence": "Official new social role deadline passed December18. Another communications role closed December11."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-West-Campus-Clayton-Missouri/Marketing-Coordinator--ACE---University-Advancement_JR96673",
+                  "status": "unavailable",
+                  "evidence": "Exact ATS and alternate board not readable; October successful date retained."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/careers/job/SLU-Saint-Louis-MO/Digital-Content-Specialist--Enrollment-_2026-10212",
+                  "status": "unavailable",
+                  "evidence": "Exact Workday and Indeed fallback unreadable."
+                },
+                {
+                  "name": "UMSL",
+                  "url": "https://www.linkedin.com/jobs/view/communications-coordinator-dean-s-assistant-at-university-of-missouri-saint-louis-4492222298",
+                  "status": "partial",
+                  "evidence": "Exact page unreadable; old alternate is not current verification."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://careers.stlcc.edu/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career index inaccessible; targeted university search attempted."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://jobsearch.createyourowncareer.com/PRH_US/go/PRH_US_Publishing_and_Corporate/9793801/?locale=en_US",
+                  "status": "partial",
+                  "evidence": "Publishing/corporate index readable; listed remote associate editor needs three-plus years. This index is not the entire publishing market."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career portal and alternate iCIMS search inaccessible."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://jobs.dayforcehcm.com/en-US/simonschustr/CANDIDATEPORTAL/jobs/7651",
+                  "status": "unavailable",
+                  "evidence": "Exact production-editor page returned a blank template."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://jobs.gem.com/hachette-book-group/am9icG9zdDqDrHLJA0rr23RsK4-W1-xt",
+                  "status": "partial",
+                  "evidence": "Careers landing accessible but exact Gem and Muse advertising-assistant pages unreadable."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers/",
+                  "status": "partial",
+                  "evidence": "Career landing accessible. Remote contractor result on board was removed in October."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Page readable but returned old snapshot; not a verified current inventory."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobboard.html",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://jobzone.publishersweekly.com/",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/search-jobs",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Cotton Cuts",
+                  "url": "https://www.cottoncuts.com/pages/careers",
+                  "status": "success",
+                  "evidence": "Exact employer part-time content description readable, including full local HTML. Pay and attendance frequency remain conditions."
+                }
+              ],
+              "evidence": "Local creative/editorial discovery, part-time/remote review and exact employer checks recorded. Stale results and passed deadlines excluded.",
+              "gap": "Major publishing boards and several university ATS pages unavailable. Illinois eligibility, pay and attendance remain explicit conditions where unresolved."
+            },
+            {
+              "family": "Video and creative production",
+              "status": "partial",
+              "queries": [
+                "St Louis \"production coordinator\" \"video\" jobs Vat19",
+                "St Louis \"podcast\" OR \"video editing\" \"coordinator\" jobs part time",
+                "\"Social Media Specialist\" \"SLMPD\" multimedia job"
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "success",
+                  "evidence": "Exact City OVP communications posting readable."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "unavailable",
+                  "evidence": "Saved family link inaccessible; held, not added."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/marketing-creative-coordinator-at-build-a-bear-workshop-4491516540",
+                  "status": "success",
+                  "evidence": "Exact Build-A-Bear description readable."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/careers",
+                  "status": "unavailable",
+                  "evidence": "Career page inaccessible; independent production-title search attempted."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.schooljobs.com/careers/siue/jobs/newprint/5568398",
+                  "status": "success",
+                  "evidence": "Official new social role deadline passed December18. Another communications role closed December11."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-West-Campus-Clayton-Missouri/Marketing-Coordinator--ACE---University-Advancement_JR96673",
+                  "status": "unavailable",
+                  "evidence": "Exact ATS and alternate board not readable; October successful date retained."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/careers/job/SLU-Saint-Louis-MO/Digital-Content-Specialist--Enrollment-_2026-10212",
+                  "status": "unavailable",
+                  "evidence": "Exact Workday and Indeed fallback unreadable."
+                },
+                {
+                  "name": "UMSL",
+                  "url": "https://www.linkedin.com/jobs/view/communications-coordinator-dean-s-assistant-at-university-of-missouri-saint-louis-4492222298",
+                  "status": "partial",
+                  "evidence": "Exact page unreadable; old alternate is not current verification."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://careers.stlcc.edu/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career index inaccessible; targeted university search attempted."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://jobsearch.createyourowncareer.com/PRH_US/go/PRH_US_Publishing_and_Corporate/9793801/?locale=en_US",
+                  "status": "partial",
+                  "evidence": "Publishing/corporate index readable; listed remote associate editor needs three-plus years. This index is not the entire publishing market."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career portal and alternate iCIMS search inaccessible."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://jobs.dayforcehcm.com/en-US/simonschustr/CANDIDATEPORTAL/jobs/7651",
+                  "status": "unavailable",
+                  "evidence": "Exact production-editor page returned a blank template."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://jobs.gem.com/hachette-book-group/am9icG9zdDqDrHLJA0rr23RsK4-W1-xt",
+                  "status": "partial",
+                  "evidence": "Careers landing accessible but exact Gem and Muse advertising-assistant pages unreadable."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers/",
+                  "status": "partial",
+                  "evidence": "Career landing accessible. Remote contractor result on board was removed in October."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Page readable but returned old snapshot; not a verified current inventory."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobboard.html",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://jobzone.publishersweekly.com/",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/search-jobs",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Cotton Cuts",
+                  "url": "https://www.cottoncuts.com/pages/careers",
+                  "status": "success",
+                  "evidence": "Exact employer part-time content description readable, including full local HTML. Pay and attendance frequency remain conditions."
+                }
+              ],
+              "evidence": "Local creative/editorial discovery, part-time/remote review and exact employer checks recorded. Stale results and passed deadlines excluded.",
+              "gap": "Major publishing boards and several university ATS pages unavailable. Illinois eligibility, pay and attendance remain explicit conditions where unresolved."
+            },
+            {
+              "family": "Local employers",
+              "status": "partial",
+              "queries": [
+                "St Louis \"Marketing Coordinator\" \"Ballpark Village\" Live hospitality",
+                "site.theromegroup.com/job communications coordinator St Louis 2026",
+                "site.siue.edu employment social media communications coordinator jobs",
+                "\"Marketing Coordinator - Ballpark Village\" \"indeed.com/viewjob\"",
+                "\"Marketing Coordinator - Ballpark Village\" \"livehospitality.com\"",
+                "site.umsl.edu OR site.stlcc.edu communications marketing jobs coordinator",
+                "\"Marketing Coordinator - Ballpark Village\" job salary responsibilities",
+                "\"Marketing Coordinator - Ballpark Village\" \"Responsibilities\"",
+                "\"Marketing Coordinator - Ballpark Village\" \"Qualifications\"",
+                "site.siue.edu employment communications social media jobs",
+                "site.umsl.edu jobs communications coordinator Dean assistant",
+                "\"Marketing Coordinator\" \"ACE\" \"JR96673\"",
+                "\"Saint Louis University\" \"Coordinator\" \"Outreach\" \"2026-09913\""
+              ],
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "success",
+                  "evidence": "Exact City OVP communications posting readable."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "unavailable",
+                  "evidence": "Saved family link inaccessible; held, not added."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/marketing-creative-coordinator-at-build-a-bear-workshop-4491516540",
+                  "status": "success",
+                  "evidence": "Exact Build-A-Bear description readable."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/careers",
+                  "status": "unavailable",
+                  "evidence": "Career page inaccessible; independent production-title search attempted."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.schooljobs.com/careers/siue/jobs/newprint/5568398",
+                  "status": "success",
+                  "evidence": "Official new social role deadline passed December18. Another communications role closed December11."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-West-Campus-Clayton-Missouri/Marketing-Coordinator--ACE---University-Advancement_JR96673",
+                  "status": "unavailable",
+                  "evidence": "Exact ATS and alternate board not readable; October successful date retained."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/careers/job/SLU-Saint-Louis-MO/Digital-Content-Specialist--Enrollment-_2026-10212",
+                  "status": "unavailable",
+                  "evidence": "Exact Workday and Indeed fallback unreadable."
+                },
+                {
+                  "name": "UMSL",
+                  "url": "https://www.linkedin.com/jobs/view/communications-coordinator-dean-s-assistant-at-university-of-missouri-saint-louis-4492222298",
+                  "status": "partial",
+                  "evidence": "Exact page unreadable; old alternate is not current verification."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://careers.stlcc.edu/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career index inaccessible; targeted university search attempted."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://jobsearch.createyourowncareer.com/PRH_US/go/PRH_US_Publishing_and_Corporate/9793801/?locale=en_US",
+                  "status": "partial",
+                  "evidence": "Publishing/corporate index readable; listed remote associate editor needs three-plus years. This index is not the entire publishing market."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career portal and alternate iCIMS search inaccessible."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://jobs.dayforcehcm.com/en-US/simonschustr/CANDIDATEPORTAL/jobs/7651",
+                  "status": "unavailable",
+                  "evidence": "Exact production-editor page returned a blank template."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://jobs.gem.com/hachette-book-group/am9icG9zdDqDrHLJA0rr23RsK4-W1-xt",
+                  "status": "partial",
+                  "evidence": "Careers landing accessible but exact Gem and Muse advertising-assistant pages unreadable."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers/",
+                  "status": "partial",
+                  "evidence": "Career landing accessible. Remote contractor result on board was removed in October."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Page readable but returned old snapshot; not a verified current inventory."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobboard.html",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://jobzone.publishersweekly.com/",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/search-jobs",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Cotton Cuts",
+                  "url": "https://www.cottoncuts.com/pages/careers",
+                  "status": "success",
+                  "evidence": "Exact employer part-time content description readable, including full local HTML. Pay and attendance frequency remain conditions."
+                }
+              ],
+              "evidence": "Local creative/editorial discovery, part-time/remote review and exact employer checks recorded. Stale results and passed deadlines excluded.",
+              "gap": "Major publishing boards and several university ATS pages unavailable. Illinois eligibility, pay and attendance remain explicit conditions where unresolved."
+            },
+            {
+              "family": "Big Five publishers",
+              "status": "partial",
+              "queries": [
+                "site.careers.penguinrandomhouse.com assistant remote United States editorial marketing",
+                "site.careers.harpercollins.com assistant coordinator remote jobs",
+                "site.simonandschusterpublishing.com careers editorial assistant remote",
+                "site.hachettebookgroup.com careers remote assistant jobs",
+                "site.macmillan.com careers remote editorial assistant"
+              ],
+              "sources": [
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://jobsearch.createyourowncareer.com/PRH_US/go/PRH_US_Publishing_and_Corporate/9793801/?locale=en_US",
+                  "status": "partial",
+                  "evidence": "Publishing/corporate index readable; listed remote associate editor needs three-plus years. This index is not the entire publishing market."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "unavailable",
+                  "evidence": "Career portal and alternate iCIMS search inaccessible."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://jobs.dayforcehcm.com/en-US/simonschustr/CANDIDATEPORTAL/jobs/7651",
+                  "status": "unavailable",
+                  "evidence": "Exact production-editor page returned a blank template."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://jobs.gem.com/hachette-book-group/am9icG9zdDqDrHLJA0rr23RsK4-W1-xt",
+                  "status": "partial",
+                  "evidence": "Careers landing accessible but exact Gem and Muse advertising-assistant pages unreadable."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers/",
+                  "status": "partial",
+                  "evidence": "Career landing accessible. Remote contractor result on board was removed in October."
+                }
+              ],
+              "evidence": "Local creative/editorial discovery, part-time/remote review and exact employer checks recorded. Stale results and passed deadlines excluded.",
+              "gap": "Major publishing boards and several university ATS pages unavailable. Illinois eligibility, pay and attendance remain explicit conditions where unresolved."
+            },
+            {
+              "family": "Publishing boards",
+              "status": "partial",
+              "queries": [
+                "remote editorial assistant publishing internship Illinois 2026 jobs",
+                "site.publishersmarketplace.com/jobs remote assistant",
+                "site.shelf-awareness.com/jobboard remote coordinator assistant",
+                "site.jobzone.publishersweekly.com remote assistant"
+              ],
+              "sources": [
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Page readable but returned old snapshot; not a verified current inventory."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobboard.html",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://jobzone.publishersweekly.com/",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/search-jobs",
+                  "status": "unavailable",
+                  "evidence": "Job board inaccessible."
+                }
+              ],
+              "evidence": "Local creative/editorial discovery, part-time/remote review and exact employer checks recorded. Stale results and passed deadlines excluded.",
+              "gap": "Major publishing boards and several university ATS pages unavailable. Illinois eligibility, pay and attendance remain explicit conditions where unresolved."
+            }
+          ],
+          "assessments": [
+            {
+              "company": "Cotton Cuts",
+              "title": "Digital Marketing Associate / Content Specialist",
+              "outcome": "conditional",
+              "reason": "Pay is unpublished; confirm hourly rate and guaranteed hours. Hybrid does not mean fully remote: confirm Chesterfield attendance and commute from the STL/Metro East home base. Part-time expansion is possible, not promised.",
+              "source": "https://www.cottoncuts.com/pages/careers"
+            },
+            {
+              "company": "Live! Hospitality & Entertainment / Ballpark Village",
+              "title": "Marketing Coordinator – Ballpark Village",
+              "outcome": "hold",
+              "reason": "Family link held: exact Glassdoor unavailable; related employer posting is a blank template. Indexed PBR version lists $20/hour, weekend work and Photoshop/Illustrator. Same requisition, full pay/hours and tools match unconfirmed.",
+              "source": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749"
+            },
+            {
+              "company": "SIUE",
+              "title": "Social Media Specialist (CS27-156 / 01616)",
+              "outcome": "excluded",
+              "reason": "Official posting closed December18, 2026. New requisition assessed separately from previously archived SIUE role.",
+              "source": "https://www.schooljobs.com/careers/siue/jobs/newprint/5568398"
+            },
+            {
+              "company": "SIUE",
+              "title": "Assistant Director of Communications (CS27-125 / 01577)",
+              "outcome": "excluded",
+              "reason": "Official deadline December11 has passed. Full minimums also include seven years in communications/media and two years management.",
+              "source": "https://www.schooljobs.com/careers/siue/jobs/newprint/5557906"
+            },
+            {
+              "company": "IAS–USA",
+              "title": "Editorial Project Assistant",
+              "outcome": "excluded",
+              "reason": "Employer requires an academic background in English and biology plus digital book production knowledge; biology requirement is unsupported.",
+              "source": "https://www.iasusa.org/about/careers/editorial-project-assistant/"
+            },
+            {
+              "company": "Penguin Random House",
+              "title": "Associate Editor, Delacorte Licensed",
+              "outcome": "excluded",
+              "reason": "Three-plus years trade editorial experience is required. No entry-level alternative established.",
+              "source": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166523029"
+            },
+            {
+              "company": "Simon & Schuster",
+              "title": "Associate Production Editor, Children’s",
+              "outcome": "hold",
+              "reason": "Exact Dayforce page is a blank template; full current qualifications and Illinois remote eligibility not confirmed.",
+              "source": "https://jobs.dayforcehcm.com/en-US/simonschustr/CANDIDATEPORTAL/jobs/7651"
+            },
+            {
+              "company": "Macmillan Learning",
+              "title": "Editorial Assistant Contractor",
+              "outcome": "excluded",
+              "reason": "Exact board says removed October8. Do not revive an old remote contractor listing.",
+              "source": "https://www.builtinaustin.com/job/editorial-assistant-contractor/11376888"
+            },
+            {
+              "company": "CSCM, LLC",
+              "title": "Part-Time Marketing & Social Media Coordinator",
+              "outcome": "hold",
+              "reason": "Local part-time lead found, but only general-board excerpts accessible. Exact posting, pay, hours and lead-generation expectations still need full review.",
+              "source": "https://www.indeed.com/q-advertising-internship-l-edwardsville%2C-il-jobs.html"
+            }
+          ]
+        }
+      }
     }
   ]
 }
