@@ -2490,6 +2490,1240 @@
           ]
         }
       }
+    },
+    {
+      "id": "2026-12-30-manual",
+      "date": "2026-12-30",
+      "status": "partial",
+      "note": "Fresh discovery and second passes for both candidates, 36 recorded searches and 40 existing listings attempted. Added one Bailey and two Morgan conditional leads. Processed two pending Bailey links and rechecked one held Morgan link. All 12 local employer portals and required publisher/board sources attempted. 17 listings reverified, 23 unconfirmed. Major ATS/inventory gaps remain; this is not an exhaustive census.",
+      "candidates": {
+        "Bailey": {
+          "new_assessed": 11,
+          "independent_additions": 1,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 1,
+          "rechecked": 19,
+          "verified": 9,
+          "unverified": 10,
+          "closed": 0,
+          "second_pass": true,
+          "query_count": 25,
+          "distinct_openings_seen": 11,
+          "coverage": [
+            {
+              "family": "Operations and business support",
+              "status": "partial",
+              "queries": [
+                "Westminster Broomfield Louisville operations administrative coordinator entry level 55000 60000 jobs",
+                "\"Broomfield\" \"Operations Coordinator\" \"entry\" careers"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=bd07a1b7e7237ddf",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/steel-sourcing-coordinator-sonoco-metal-packaging-JV_IC1148161_KO0,26_KE27,49.htm?jl=1010360962648",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/creative-traffic-coordinator-at-weissman-4473388881",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://forms.cod.uscourts.gov/recruitment/position/16/apply",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Projects and programs",
+              "status": "partial",
+              "queries": [
+                "Denver project program coordinator entry level training 2026 jobs"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=bd07a1b7e7237ddf",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/steel-sourcing-coordinator-sonoco-metal-packaging-JV_IC1148161_KO0,26_KE27,49.htm?jl=1010360962648",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/creative-traffic-coordinator-at-weissman-4473388881",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://forms.cod.uscourts.gov/recruitment/position/16/apply",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Inventory and purchasing",
+              "status": "partial",
+              "queries": [
+                "Broomfield inventory order management logistics coordinator business jobs",
+                "\"Steel Sourcing Coordinator\" \"Sonoco\" Broomfield salary"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=bd07a1b7e7237ddf",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/steel-sourcing-coordinator-sonoco-metal-packaging-JV_IC1148161_KO0,26_KE27,49.htm?jl=1010360962648",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/creative-traffic-coordinator-at-weissman-4473388881",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://forms.cod.uscourts.gov/recruitment/position/16/apply",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Customer operations",
+              "status": "partial",
+              "queries": [
+                "\"Denver\" \"Account Coordinator\" \"Assistant Account Executive\" jobs",
+                "Denver Client Services Coordinator Account Services Associate Client Experience Coordinator Marketing Account Coordinator",
+                "\"Denver\" \"Client Services Coordinator\" \"55000\" careers",
+                "\"Screen Pilot\" \"Account Coordinator\" careers"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=bd07a1b7e7237ddf",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/steel-sourcing-coordinator-sonoco-metal-packaging-JV_IC1148161_KO0,26_KE27,49.htm?jl=1010360962648",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/creative-traffic-coordinator-at-weissman-4473388881",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://forms.cod.uscourts.gov/recruitment/position/16/apply",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Marketing execution",
+              "status": "partial",
+              "queries": [
+                "Denver Retail Marketing Coordinator Shopper Marketing Coordinator Trade Marketing Coordinator",
+                "Denver Channel Marketing Coordinator Brand Activation Coordinator Wholesale Marketing Coordinator",
+                "\"Denver\" \"Retail Marketing Specialist\" careers",
+                "\"Center Store Specialist\" \"Empire\" \"Lakewood\""
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=bd07a1b7e7237ddf",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/steel-sourcing-coordinator-sonoco-metal-packaging-JV_IC1148161_KO0,26_KE27,49.htm?jl=1010360962648",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/creative-traffic-coordinator-at-weissman-4473388881",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://forms.cod.uscourts.gov/recruitment/position/16/apply",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Employer coverage",
+              "status": "partial",
+              "queries": [
+                "Coalfire Colorado coordinator careers",
+                "Loenbro Colorado onboarding coordinator careers",
+                "Scrum Alliance internal careers jobs",
+                "Trimble Westminster office marketing coordinator careers",
+                "Choice Digital Broomfield account operations careers",
+                "Dexterra Colorado facilities coordinator careers",
+                "BAE Broomfield administrative assistant careers",
+                "Lumen Colorado operations coordinator careers",
+                "Conga Colorado account coordinator careers",
+                "Viega Broomfield customer support careers",
+                "Kaiser Colorado administrative specialist careers",
+                "UCHealth Broomfield administrative business coordinator careers"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=bd07a1b7e7237ddf",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/steel-sourcing-coordinator-sonoco-metal-packaging-JV_IC1148161_KO0,26_KE27,49.htm?jl=1010360962648",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/creative-traffic-coordinator-at-weissman-4473388881",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Direct employers",
+                  "url": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Public employers",
+                  "url": "https://forms.cod.uscourts.gov/recruitment/position/16/apply",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Universities",
+                  "url": "https://jobs.colorado.edu/jobs/JobDetail/Procurement-and-Inventory-Agent/76607",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Coalfire",
+                  "url": "https://careers.coalfire.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Loenbro",
+                  "url": "https://loenbro.com/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Scrum Alliance",
+                  "url": "https://careers.smartrecruiters.com/scrumalliance",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Trimble",
+                  "url": "https://trimblecareers.trimble.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Choice Digital",
+                  "url": "https://choicedigital.com/why-choice-digital/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Dexterra",
+                  "url": "https://dexterra.com/en-us/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "BAE Systems",
+                  "url": "https://jobs.baesystems.com/global/en/colorado",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Lumen",
+                  "url": "https://jobs.lumen.com/global/en/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Conga",
+                  "url": "https://conga.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Viega",
+                  "url": "https://careers.viega.com/us/en/broomfield-jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Kaiser Permanente",
+                  "url": "https://www.kaiserpermanentejobs.org/location/colorado-jobs/641/6252001-5417618/3",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UCHealth",
+                  "url": "https://careers.uchealth.org/en/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            }
+          ],
+          "assessments": [
+            {
+              "company": "Sonoco Metal Packaging",
+              "title": "Steel Sourcing Coordinator",
+              "outcome": "excluded",
+              "reason": "Current employer-indexed JR-160974 lists $44,160–$49,680, below revised pay criteria. Purchasing/finance, ERP and MRP experience are also gaps. New January 18 deadline supersedes older copies; not excluded as closed.",
+              "source": "https://sonoco.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Steel-Sourcing-Coordinator_JR-160974"
+            },
+            {
+              "company": "Empire Marketing Strategies",
+              "title": "Center Store Specialist",
+              "outcome": "excluded",
+              "reason": "Indexed exact Lakewood opening lists $31,875–$51,000 and in-store shelf/display/merchandising work. Does not meet revised pay and role criteria; direct Glassdoor unreadable.",
+              "source": "https://www.simplyhired.com/job/mCsIoWx73Vd74uXusdKu-li-S6L0mAsvYmOwkMIspIaMyzClsWTFIg"
+            },
+            {
+              "company": "Screen Pilot",
+              "title": "Account Coordinator",
+              "outcome": "conditional",
+              "reason": "Added. $55–60K base, hybrid Denver, development benefits. Marketing/account year and agency tools remain material gaps; retail campaign implementation is not agency experience.",
+              "source": "https://jobs.gusto.com/postings/screen-pilot-account-coordinator-9d127ac5-3954-4e74-bf1d-59015099a201"
+            },
+            {
+              "company": "Loenbro",
+              "title": "Onboarding Coordinator",
+              "outcome": "excluded",
+              "reason": "Search located an on-site Leander, Texas role, not a Colorado opening.",
+              "source": "https://job-boards.greenhouse.io/loenbro/jobs/4559533009"
+            },
+            {
+              "company": "Loenbro",
+              "title": "People Operations Coordinator",
+              "outcome": "excluded",
+              "reason": "Search located on-site Nashville, Tennessee, not Colorado.",
+              "source": "https://job-boards.greenhouse.io/loenbro/jobs/4557391009"
+            },
+            {
+              "company": "BAE Systems",
+              "title": "Administrative Assistant III (133504BR)",
+              "outcome": "hold",
+              "reason": "Local Broomfield role indexed. Full current ATS description, minimum experience and pay not confirmed; no inferred qualification.",
+              "source": "https://jobs.baesystems.com/global/en/job/133504BR"
+            },
+            {
+              "company": "Viega",
+              "title": "Customer Support Specialist (17714)",
+              "outcome": "hold",
+              "reason": "Broomfield order/customer support indexed, but full current inventory/pay and call-volume requirements remain unresolved.",
+              "source": "https://careers.viega.com/apac/en/job/17714/Customer-Support-Specialist"
+            },
+            {
+              "company": "Trimble",
+              "title": "Field Marketing Coordinator (R58603)",
+              "outcome": "hold",
+              "reason": "Westminster role indexed, but main work requires technology/construction-software field marketing and end-to-end event ownership. Full current description and deadline not confirmed; retail campaign execution is not equivalent.",
+              "source": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Field-Marketing-Coordinator_R58603"
+            },
+            {
+              "company": "Kaiser Permanente",
+              "title": "Administrative Specialist III (1464880)",
+              "outcome": "hold",
+              "reason": "Exact $70,500–$91,190 role readable. Littleton onsite, 50% travel, and two years administrative support or related experience. Executive support, reports, systems and long commute need review; no inferred equivalence from degree alone.",
+              "source": "https://www.kaiserpermanentejobs.org/job/littleton/administrative-specialist-iii/641/104946443056"
+            },
+            {
+              "company": "Allen Lund Company",
+              "title": "Logistics Coordinator (Entry-Level)",
+              "outcome": "hold",
+              "reason": "Indexed Broomfield entry-level role offers training and development. Exact posting and base pay not established; no automatic addition of pay-unknown role.",
+              "source": "https://www.indeed.com/q-logistics-coordinator-remote-l-broomfield%2C-co-jobs.html"
+            },
+            {
+              "company": "Dexterra",
+              "title": "Facilities Coordinator",
+              "outcome": "excluded",
+              "reason": "Search located an onsite Vancouver role, not a Colorado opportunity.",
+              "source": "https://jobs.smartrecruiters.com/Dexterra/744000164578809-facilities-coordinator"
+            }
+          ]
+        },
+        "Morgan": {
+          "new_assessed": 3,
+          "independent_additions": 2,
+          "family_additions": 0,
+          "qualified_additions": 0,
+          "conditional_additions": 2,
+          "rechecked": 21,
+          "verified": 8,
+          "unverified": 13,
+          "closed": 0,
+          "second_pass": true,
+          "query_count": 11,
+          "distinct_openings_seen": 3,
+          "coverage": [
+            {
+              "family": "Communications and editorial",
+              "status": "partial",
+              "queries": [
+                "St Louis communications editorial assistant coordinator entry level jobs",
+                "\"St Louis\" \"communications assistant\" entry level careers"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/web-and-digital-content-coordinator-at-clayco-4477568884",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.siue.edu/employment/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Social-Media-Coordinator---Surgery_JR97988",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/en-US/Careers/job/Coordinator--Outreach---Communications_2026-09913-1",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UMSL",
+                  "url": null,
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://stlcc.edu/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://careers.penguinrandomhouse.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://careers.simonandschuster.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://www.hachettebookgroup.com/about/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobs.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://www.publishersweekly.com/pw/jobzone/index.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Social and digital content",
+              "status": "partial",
+              "queries": [
+                "Edwardsville St Louis social media content specialist coordinator jobs part time"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/web-and-digital-content-coordinator-at-clayco-4477568884",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.siue.edu/employment/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Social-Media-Coordinator---Surgery_JR97988",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/en-US/Careers/job/Coordinator--Outreach---Communications_2026-09913-1",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UMSL",
+                  "url": null,
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://stlcc.edu/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://careers.penguinrandomhouse.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://careers.simonandschuster.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://www.hachettebookgroup.com/about/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobs.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://www.publishersweekly.com/pw/jobzone/index.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Video and creative production",
+              "status": "partial",
+              "queries": [
+                "St Louis video podcast production project coordinator Vat19 jobs"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/web-and-digital-content-coordinator-at-clayco-4477568884",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.siue.edu/employment/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Social-Media-Coordinator---Surgery_JR97988",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/en-US/Careers/job/Coordinator--Outreach---Communications_2026-09913-1",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UMSL",
+                  "url": null,
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://stlcc.edu/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://careers.penguinrandomhouse.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://careers.simonandschuster.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://www.hachettebookgroup.com/about/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobs.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://www.publishersweekly.com/pw/jobzone/index.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Local employers",
+              "status": "partial",
+              "queries": [
+                "site.theromegroup.com communications marketing coordinator jobs 2026"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/web-and-digital-content-coordinator-at-clayco-4477568884",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.siue.edu/employment/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Social-Media-Coordinator---Surgery_JR97988",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/en-US/Careers/job/Coordinator--Outreach---Communications_2026-09913-1",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UMSL",
+                  "url": null,
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://stlcc.edu/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://careers.penguinrandomhouse.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://careers.simonandschuster.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://www.hachettebookgroup.com/about/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobs.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://www.publishersweekly.com/pw/jobzone/index.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Big Five publishers",
+              "status": "partial",
+              "queries": [
+                "Penguin Random House HarperCollins remote internships editorial assistant 2027",
+                "Macmillan Hachette Simon Schuster remote marketing assistant careers",
+                "\"Macmillan\" \"Marketing Assistant, Flatiron\" contract"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/web-and-digital-content-coordinator-at-clayco-4477568884",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.siue.edu/employment/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Social-Media-Coordinator---Surgery_JR97988",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/en-US/Careers/job/Coordinator--Outreach---Communications_2026-09913-1",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UMSL",
+                  "url": null,
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://stlcc.edu/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://careers.penguinrandomhouse.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://careers.simonandschuster.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://www.hachettebookgroup.com/about/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobs.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://www.publishersweekly.com/pw/jobzone/index.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            },
+            {
+              "family": "Publishing boards",
+              "status": "partial",
+              "queries": [
+                "site.publishersmarketplace.com jobs remote assistant",
+                "site.shelf-awareness.com jobs remote publishing internship",
+                "\"remote\" \"editorial assistant\" \"Illinois\" publishing"
+              ],
+              "evidence": "Fresh discovery and candidate-specific screening recorded. Full exact pages used where readable; indexed and inaccessible leads were held or excluded with stated evidence.",
+              "gap": "Incomplete ATS inventories, unreadable exact pages and remote-state terms prevent complete coverage.",
+              "sources": [
+                {
+                  "name": "Indeed",
+                  "url": "https://www.indeed.com/viewjob?jk=412504cb67a9be3a",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Glassdoor",
+                  "url": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/jobs/view/web-and-digital-content-coordinator-at-clayco-4477568884",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Vat19",
+                  "url": "https://www.vat19.com/jobs",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SIUE",
+                  "url": "https://www.siue.edu/employment/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "WashU",
+                  "url": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Social-Media-Coordinator---Surgery_JR97988",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "SLU",
+                  "url": "https://slu.wd5.myworkdayjobs.com/en-US/Careers/job/Coordinator--Outreach---Communications_2026-09913-1",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "UMSL",
+                  "url": null,
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "STLCC",
+                  "url": "https://stlcc.edu/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Penguin Random House",
+                  "url": "https://careers.penguinrandomhouse.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "HarperCollins",
+                  "url": "https://careers-harpercollins.icims.com/jobs/search",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Simon & Schuster",
+                  "url": "https://careers.simonandschuster.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Hachette",
+                  "url": "https://www.hachettebookgroup.com/about/careers/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Macmillan",
+                  "url": "https://us.macmillan.com/careers",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Marketplace",
+                  "url": "https://www.publishersmarketplace.com/jobs/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Shelf Awareness",
+                  "url": "https://www.shelf-awareness.com/jobs.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Publishers Weekly JobZone",
+                  "url": "https://www.publishersweekly.com/pw/jobzone/index.html",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                },
+                {
+                  "name": "Bookjobs",
+                  "url": "https://www.bookjobs.com/",
+                  "status": "partial",
+                  "evidence": "Attempted this run. Exact openings or landing pages were read where possible; a complete current inventory was not established."
+                }
+              ]
+            }
+          ],
+          "assessments": [
+            {
+              "company": "Live! Hospitality / Ballpark Village",
+              "title": "Marketing Coordinator",
+              "outcome": "hold",
+              "reason": "Saved exact Glassdoor inaccessible and related employer UKG template blank. $20/hour and Illustrator requirement indexed, but same current requisition/hours not confirmed.",
+              "source": "https://www.glassdoor.com/job-listing/marketing-coordinator-ballpark-village-live-hospitality-entertainment-JV_IC1131270_KO0,38_KE39,69.htm?jl=1010365236749"
+            },
+            {
+              "company": "Macmillan / Flatiron Books",
+              "title": "Marketing Assistant (contract)",
+              "outcome": "conditional",
+              "reason": "Added exact readable board listing. Entry-level, $24/hour, 35 hours for six months. Remote US advertised; Illinois vendor eligibility and contracting requirement unresolved.",
+              "source": "https://www.builtinboston.com/job/marketing-assistant-flatiron-books-contract/12323863"
+            },
+            {
+              "company": "Incarnate Word Academy",
+              "title": "Marketing and Engagement Associate",
+              "outcome": "conditional",
+              "reason": "Added. Explicit early-career opening accepts recent graduates. Relevant writing/Canva/social experience. $40–45K below target; campus commute, events and school systems need review.",
+              "source": "https://www.theromegroup.com/job/48468/incarnate-word-academy-st-louis-city-22-marketing-and-engagement-associate/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
