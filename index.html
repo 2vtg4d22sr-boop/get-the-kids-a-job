@@ -316,6 +316,9 @@ function togglePdfQueue(){
  showPdfQueueExpansion(candidate);
  if(!collapsedPdfQueues.has(candidate))loadPdfQueue();
 }
+// Family dismissed these unavailable requests after completing the PDFs outside the Hub.
+const dismissedUnavailablePdfJobs=new Set([35,42,55,57,70,91]);
+function dismissedPdfRequest(p){return !p.ready&&p.fulfillment_state==="needs_review"&&dismissedUnavailablePdfJobs.has(Number(p.job_id))}
 function pdfQueueState(p){
  if(p.ready)return "Ready";
  if(p.fulfillment_state==="needs_review")return "Unavailable";
@@ -380,7 +383,8 @@ async function loadPdfQueue(){
   }
   if(tilePdfUser!==user)tilePdfStates.clear();tilePdfUser=user;
   ids.forEach(id=>tilePdfStates.delete(id));rows.forEach(row=>tilePdfStates.set(Number(row.job_id),row));paintTilePdfButtons();
-  if(allowed){document.getElementById("pdfQueueTitle").textContent="Application PDFs · "+rows.filter(p=>p.ready).length+" ready / "+rows.filter(p=>!p.ready).length+" queued";showPdfQueueExpansion(view);setBulkPdfSnapshot(user,view,rows,jobMap);const list=pdfQueueList(rows,jobMap);if(body.innerHTML!==list)body.innerHTML=list;}
+  const visibleRows=rows.filter(p=>!dismissedPdfRequest(p));
+  if(allowed){document.getElementById("pdfQueueTitle").textContent="Application PDFs · "+visibleRows.filter(p=>p.ready).length+" ready / "+visibleRows.filter(p=>!p.ready).length+" queued";showPdfQueueExpansion(view);setBulkPdfSnapshot(user,view,visibleRows,jobMap);const list=pdfQueueList(visibleRows,jobMap);if(body.innerHTML!==list)body.innerHTML=list;}
  }catch(_){if(current()){bulkPdfSnapshot=null;paintBulkPdfButton();body.textContent="Couldn’t load PDF requests. Try Refresh."}}
 }
 function schedulePdfQueue(){paintTilePdfButtons();setTimeout(loadPdfQueue,0)}
